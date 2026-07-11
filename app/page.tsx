@@ -16,7 +16,7 @@ import Footer from "../components/Footer";
 export default function Home() {
   const [activeSection, setActiveSection] = useState("home");
   const [showScrollTop, setShowScrollTop] = useState(false);
-  const CONTACT_LINK = "https://wa.me/6285790865350";
+  const CONTACT_LINK = "https://wa.me/6285706637146?text=Halo%20titip.moment%2C%20saya%20tertarik%20dengan%20layanan%20Wedding%20Content%20Creator%20%2F%20Undangan%20Digital.%20Boleh%20tahu%20info%20selengkapnya%3F";
 
   // Scrollspy & Back to Top button scroll triggers
   useEffect(() => {
@@ -83,7 +83,7 @@ export default function Home() {
     "@type": "LocalBusiness",
     "name": "titip.moment",
     "image": "https://landing-titip-momenmu.vercel.app/titip-momen-logo.png",
-    "telephone": "+6285790865350",
+    "telephone": "+6285706637146",
     "url": "https://landing-titip-momenmu.vercel.app/",
     "address": {
       "@type": "PostalAddress",

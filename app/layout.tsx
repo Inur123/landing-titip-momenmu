@@ -10,7 +10,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 export const metadata: Metadata = {
   title: "titip.moment | Wedding Content Creator & Undangan Digital Magetan",
   description:
-    "Spesialis Wedding Content Creator (WCC), Undangan Web Digital Premium, & Hang Tags Modern di Magetan & Jawa Timur. Abadikan momen pernikahanmu secara estetik.",
+    "Spesialis Wedding Content Creator (WCC), Undangan Web Digital Premium, & Hang Tags Modern di Magetan & Jawa Timur. Abadikan momen pernikahanmu secara Aesthetic.",
   keywords: [
     "wedding content creator",
     "wedding content creator magetan",
@@ -36,7 +36,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "titip.moment | Wedding Content Creator & Undangan Digital Magetan",
     description:
-      "Abadikan momen pernikahanmu secara estetik. Layanan WCC, Undangan Web Digital Premium, & Hang Tags Modern di Magetan & Jawa Timur.",
+      "Abadikan momen pernikahanmu secara Aesthetic. Layanan WCC, Undangan Web Digital Premium, & Hang Tags Modern di Magetan & Jawa Timur.",
     url: "https://landing-titip-momenmu.vercel.app/",
     siteName: "titip.moment",
     images: [
@@ -54,7 +54,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "titip.moment | Wedding Content Creator & Undangan Digital Magetan",
     description:
-      "Abadikan momen pernikahanmu secara estetik. Layanan WCC, Undangan Web Digital Premium, & Hang Tags Modern.",
+      "Abadikan momen pernikahanmu secara Aesthetic. Layanan WCC, Undangan Web Digital Premium, & Hang Tags Modern.",
     images: ["/titip-momen-logo.png"],
   },
   robots: {
