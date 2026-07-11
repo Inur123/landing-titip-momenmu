@@ -50,7 +50,7 @@ body {
   animation: marquee 45s linear infinite;
 }
 
-@media (hover: hover) {
+@media (hover: hover) and (min-width: 1024px) {
   .animate-marquee:hover {
     animation-play-state: paused !important;
   }
