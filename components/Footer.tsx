@@ -5,11 +5,10 @@ import Image from "next/image";
 import { MapPin, Mail as MailIcon, Phone, Instagram } from "lucide-react";
 
 interface FooterProps {
-  CONTACT_LINK: string;
   handleScrollTo: (e: React.MouseEvent<HTMLButtonElement | HTMLAnchorElement>, id: string) => void;
 }
 
-export default function Footer({ CONTACT_LINK, handleScrollTo }: FooterProps) {
+export default function Footer({ handleScrollTo }: FooterProps) {
   return (
     <footer className="bg-zinc-950 text-zinc-400 py-16 border-t border-zinc-900 mt-auto">
       <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">

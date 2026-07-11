@@ -2,7 +2,6 @@
 
 import React, { useState, useEffect } from "react";
 import { ArrowUp } from "lucide-react";
-import { motion, AnimatePresence } from "framer-motion";
 
 // Import Refactored Components
 import Header from "../components/Header";
@@ -79,8 +78,31 @@ export default function Home() {
     }
   };
 
+  const jsonLd = {
+    "@context": "https://schema.org",
+    "@type": "LocalBusiness",
+    "name": "titip.moment",
+    "image": "https://landing-titip-momenmu.vercel.app/titip-momen-logo.png",
+    "telephone": "+6285790865350",
+    "url": "https://landing-titip-momenmu.vercel.app/",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Magetan",
+      "addressRegion": "Jawa Timur",
+      "addressCountry": "ID"
+    },
+    "description": "Spesialis Wedding Content Creator (WCC), Undangan Web Digital Premium, & Hang Tags Modern di Magetan, Jawa Timur.",
+    "priceRange": "RP"
+  };
+
   return (
     <div className="flex flex-col min-h-screen bg-[#FAF8F5] text-zinc-900">
+      {/* JSON-LD Local Business Structured Data for Google SEO */}
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      
       {/* Refactored Header */}
       <Header 
         activeSection={activeSection} 
@@ -115,7 +137,6 @@ export default function Home() {
 
       {/* Refactored Footer */}
       <Footer 
-        CONTACT_LINK={CONTACT_LINK} 
         handleScrollTo={handleScrollTo} 
       />
 
