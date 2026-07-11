@@ -11,6 +11,9 @@ export const metadata: Metadata = {
   title: "titip.moment | Wedding Content Creator & Undangan Digital",
   description: "Spesialis Wedding Content Creator (WCC), Undangan Digital Premium, & Hang Tags Modern di Magetan, Jawa Timur. Jadikan momen pernikahanmu abadi dan estetik.",
   keywords: ["wedding content creator", "wcc magetan", "undangan digital magetan", "undangan digital", "hang tags", "titip moment"],
+  icons: {
+    icon: "/titip-momen-logo.png",
+  },
 };
 
 export default function RootLayout({
