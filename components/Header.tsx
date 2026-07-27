@@ -1,9 +1,8 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import { Menu, X } from "lucide-react";
-import { motion } from "framer-motion";
 
 interface HeaderProps {
   activeSection: string;
@@ -13,39 +12,56 @@ interface HeaderProps {
 
 export default function Header({ activeSection, handleScrollTo, CONTACT_LINK }: HeaderProps) {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const [scrolled, setScrolled] = useState(false);
+
+  // Prevent hydration flicker on refresh by evaluating window.scrollY synchronously after mount
+  useEffect(() => {
+    const updateScroll = () => {
+      setScrolled(window.scrollY > 20);
+    };
+
+    updateScroll();
+    window.addEventListener("scroll", updateScroll, { passive: true });
+    return () => window.removeEventListener("scroll", updateScroll);
+  }, []);
 
   const menuItems = [
     { id: "home", label: "Beranda" },
     { id: "services", label: "Layanan" },
-    { id: "portfolio", label: "Portfolio" },
-    { id: "pricing", label: "Pilihan Paket" },
-    { id: "testimonials", label: "Testimoni" },
+    { id: "portfolio", label: "Karya" },
+    { id: "pricing", label: "Paket" },
+    { id: "cerita", label: "Cerita" },
     { id: "faq", label: "FAQ" },
   ];
 
   return (
     <>
-      <header className="sticky top-0 z-50 bg-[#FAF8F5]/90 backdrop-blur-md border-b border-zinc-200/80">
-        <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      <header 
+        className={`fixed inset-x-0 top-0 z-50 text-white ${
+          scrolled ? "bg-[#10101a] shadow-xl py-0.5" : "bg-transparent py-0"
+        } transition-[padding,box-shadow] duration-300`}
+      >
+        <nav className="w-[min(1180px,calc(100%-48px))] lg:w-[min(1080px,100%)] mx-auto h-[64px] md:h-[72px] flex items-center justify-between">
+          {/* Brand Logo */}
           <button 
             onClick={(e) => {
               e.preventDefault();
               window.scrollTo({ top: 0, behavior: "smooth" });
             }}
-            className="flex items-center gap-2 group cursor-pointer border-none bg-transparent"
+            className="flex items-center gap-2 cursor-pointer border-none bg-transparent p-0 text-left"
           >
             <Image 
               src="/titip-momen-logo.png" 
               alt="titip.moment logo" 
-              width={160} 
-              height={50} 
-              className="object-contain h-12 w-auto"
+              width={140} 
+              height={40} 
+              className="object-contain h-7 md:h-8 w-auto"
               priority
             />
           </button>
 
-          {/* Desktop Navigation with sliding active underline indicator */}
-          <nav className="hidden md:flex items-center gap-8">
+          {/* Desktop Navlinks */}
+          <div className="hidden md:flex items-center gap-5 lg:gap-8 text-[12px] lg:text-[13px] font-bold">
             {menuItems.map((item) => {
               const isActive = activeSection === item.id;
               return (
@@ -59,75 +75,71 @@ export default function Header({ activeSection, handleScrollTo, CONTACT_LINK }: 
                       handleScrollTo(e, item.id);
                     }
                   }}
-                  className={`font-semibold transition-colors cursor-pointer border-none bg-transparent relative py-1.5 text-sm ${
-                    isActive ? "text-[#D92525]" : "text-zinc-700 hover:text-[#D92525]"
+                  className={`transition-colors cursor-pointer border-none bg-transparent p-0 ${
+                    isActive 
+                      ? "text-[#ffc6a4] font-extrabold opacity-100" 
+                      : "opacity-75 hover:opacity-100 text-white"
                   }`}
                 >
                   {item.label}
-                  {isActive && (
-                    <motion.span
-                      layoutId="desktopActiveIndicator"
-                      className="absolute bottom-0 left-0 right-0 h-0.5 bg-[#D92525] rounded-full"
-                      transition={{ type: "spring", stiffness: 380, damping: 30 }}
-                    />
-                  )}
                 </button>
               );
             })}
-          </nav>
+          </div>
 
-          <div className="hidden md:flex">
+          {/* Action Button & Mobile Toggle */}
+          <div className="flex items-center gap-4">
             <a 
               href={CONTACT_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="bg-[#D92525] hover:bg-red-700 text-white px-6 py-2.5 rounded-full font-bold transition-all shadow-sm hover:shadow cursor-pointer border-none block text-center"
+              className="hidden md:inline-flex items-center justify-center gap-2 px-4 py-2.5 lg:px-5 lg:py-3.5 rounded-xl bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white text-[11px] lg:text-[13px] font-extrabold transition-all hover:-translate-y-0.5 shadow-md"
             >
-              Hubungi Kami
+              Mulai Ceritamu
             </a>
-          </div>
 
-          {/* Mobile Menu Button */}
-          <button 
-            onClick={() => setMobileMenuOpen(true)}
-            className="md:hidden p-2 text-zinc-800 hover:text-[#D92525] transition-colors focus:outline-none cursor-pointer border-none bg-transparent"
-            aria-label="Open Menu"
-          >
-            <Menu className="w-6 h-6" />
-          </button>
-        </div>
+            <button 
+              onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+              className="md:hidden border-none bg-transparent text-white text-2xl cursor-pointer p-2"
+              aria-label="Toggle menu"
+            >
+              {mobileMenuOpen ? <X className="w-7 h-7 text-white" /> : <Menu className="w-7 h-7 text-white" />}
+            </button>
+          </div>
+        </nav>
       </header>
 
-      {/* Mobile Navigation Drawer - Premium Right Side Full Height Slide-in */}
-      {/* Backdrop Overlay */}
+      {/* Mobile Drawer Backdrop & Drawer Panel */}
       <div 
-        className={`fixed inset-0 bg-black/40 backdrop-blur-sm z-50 transition-opacity duration-300 md:hidden ${
-          mobileMenuOpen ? "opacity-100 pointer-events-auto" : "opacity-0 pointer-events-none"
+        className={`fixed inset-0 z-50 bg-black/60 backdrop-blur-xs md:hidden transition-opacity duration-300 pointer-events-auto ${
+          mobileMenuOpen ? "opacity-100" : "opacity-0 pointer-events-none"
         }`}
         onClick={() => setMobileMenuOpen(false)}
       />
-      {/* Drawer Container */}
-      <div className={`fixed top-0 right-0 h-full w-[80%] max-w-sm bg-[#FAF8F5] shadow-2xl flex flex-col p-6 z-50 transition-transform duration-300 ease-in-out md:hidden border-l border-zinc-200 ${
-        mobileMenuOpen ? "translate-x-0" : "translate-x-full"
-      }`}>
-        <div className="flex items-center justify-between mb-8">
+
+      <div 
+        className={`fixed top-0 right-0 bottom-0 z-50 w-[85%] max-w-[340px] bg-[#10101a] text-white flex flex-col p-6 md:hidden shadow-2xl transition-transform duration-300 ease-out ${
+          mobileMenuOpen ? "translate-x-0" : "translate-x-full"
+        }`}
+      >
+        <div className="flex items-center justify-between pb-6 border-b border-white/10">
           <Image 
             src="/titip-momen-logo.png" 
             alt="titip.moment logo" 
             width={130} 
-            height={40} 
-            className="object-contain h-10 w-auto"
+            height={36} 
+            className="object-contain h-8 w-auto"
           />
           <button 
             onClick={() => setMobileMenuOpen(false)}
-            className="p-2 text-zinc-800 hover:text-[#D92525] focus:outline-none cursor-pointer border-none bg-transparent"
+            className="text-white p-2 border-none bg-transparent cursor-pointer hover:text-[#ff5d6c] transition-colors"
+            aria-label="Close menu"
           >
-            <X className="w-6 h-6" />
+            <X className="w-7 h-7" />
           </button>
         </div>
 
-        {/* Navigation Items */}
-        <div className="flex flex-col gap-6 flex-grow">
+        <div className="flex flex-col gap-6 mt-8">
           {menuItems.map((item) => {
             const isActive = activeSection === item.id;
             return (
@@ -142,28 +154,25 @@ export default function Header({ activeSection, handleScrollTo, CONTACT_LINK }: 
                     handleScrollTo(e, item.id);
                   }
                 }}
-                className={`text-lg font-bold py-1 cursor-pointer text-left w-full border-none bg-transparent relative flex items-center justify-between ${
-                  isActive ? "text-[#D92525]" : "text-zinc-800 hover:text-[#D92525]"
+                className={`text-left text-lg font-bold border-none bg-transparent cursor-pointer flex items-center justify-between transition-colors ${
+                  isActive ? "text-[#ffc6a4]" : "text-white hover:text-[#ff5d6c]"
                 }`}
               >
-                {item.label}
-                {isActive && (
-                  <span className="w-2 h-2 rounded-full bg-[#D92525]" />
-                )}
+                <span>{item.label}</span>
+                {isActive && <span className="text-[#ffc6a4]">✦</span>}
               </button>
             );
           })}
         </div>
 
-        {/* Drawer Footer CTA */}
-        <div className="mt-auto pt-6 border-t border-zinc-200">
+        <div className="mt-auto pt-6 border-t border-white/10">
           <a 
             href={CONTACT_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full bg-[#D92525] text-white py-3 rounded-full text-center font-bold hover:bg-red-700 transition-colors cursor-pointer border-none block"
+            className="w-full inline-flex items-center justify-center py-3.5 rounded-xl bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white font-extrabold text-sm transition-colors shadow-md"
           >
-            Hubungi Kami
+            Mulai Ceritamu
           </a>
         </div>
       </div>

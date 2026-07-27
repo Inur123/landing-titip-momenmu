@@ -1,141 +1,89 @@
 "use client";
 
-import React, { useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-
-const fadeInUp = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as const } }
-};
+import React from "react";
 
 export default function Portfolio() {
-  const [portfolioFilter, setPortfolioFilter] = useState("all");
-
-  const portfolioItems = [
-    {
-      id: 1,
-      title: "Anisa & Rizky Wedding BTS",
-      category: "wcc",
-      image: "https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=600&auto=format&fit=crop",
-      desc: "Warm tones aesthetic, captured raw on iPhone 15 Pro",
-    },
-    {
-      id: 2,
-      title: "Minimalist Elegance Digital Web",
-      category: "undangan",
-      image: "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?q=80&w=600&auto=format&fit=crop",
-      desc: "Clean layout, auto-scroll music, elegant RSVP system",
-    },
-    {
-      id: 3,
-      title: "Gold Foil Hang Tags Custom",
-      category: "hangtags",
-      image: "https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?q=80&w=600&auto=format&fit=crop",
-      desc: "Premium cardstock with textured gold details for souvenirs",
-    },
-    {
-      id: 4,
-      title: "Salsa & Daffa Intimate Wedding Reels",
-      category: "wcc",
-      image: "https://images.unsplash.com/photo-1519225495810-7517c247912e?q=80&w=600&auto=format&fit=crop",
-      desc: "Aesthetic transitions & audio design ready for Instagram",
-    },
-    {
-      id: 5,
-      title: "Floral Watercolor Web Invitation",
-      category: "undangan",
-      image: "https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?q=80&w=600&auto=format&fit=crop",
-      desc: "Beautiful pastel vibes, Google Map integrations",
-    },
-    {
-      id: 6,
-      title: "Earthy Colors Souvenir Tags",
-      category: "hangtags",
-      image: "https://images.unsplash.com/photo-1549417229-aa67d3263c09?q=80&w=600&auto=format&fit=crop",
-      desc: "Eco-friendly craft paper tags with minimalist layout",
-    },
-  ];
-
-  const filteredPortfolio = portfolioFilter === "all" 
-    ? portfolioItems 
-    : portfolioItems.filter(item => item.category === portfolioFilter);
-
   return (
-    <section id="portfolio" className="py-24 bg-white border-t border-zinc-200/60">
-      <div className="max-w-7xl mx-auto px-6">
-        <motion.div 
-          className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={fadeInUp}
-        >
-          <div className="flex flex-col gap-3">
-            <span className="text-xs font-bold tracking-widest text-[#D92525] uppercase">Galeri Karya</span>
-            <h2 className="text-3xl md:text-4xl font-extrabold text-zinc-950 tracking-tight">
-              Portofolio Terbaru Kami
+    <section id="portfolio" className="py-[70px] md:py-[104px] bg-[#10101a] text-white">
+      <div className="w-[min(1180px,calc(100%-48px))] max-md:w-[min(100%-30px,1180px)] max-[1050px]:w-[min(100%-42px,900px)] mx-auto">
+        <div className="flex justify-between items-end gap-[20px] mb-[35px] max-sm:flex-col max-sm:items-start">
+          <div>
+            <span className="font-mono text-[10px] font-medium tracking-[1.1px] uppercase text-[#ffc6a4]">
+              02 — Karya pilihan
+            </span>
+            <h2 className="mt-[10px] mb-0 font-serif font-extrabold text-[clamp(34px,4vw,53px)] leading-none tracking-[-2px]">
+              Our favourite<br />love stories.
             </h2>
           </div>
-          
-          {/* Filter Tabs */}
-          <div className="flex flex-wrap gap-2">
-            {[
-              { label: "Semua", value: "all" },
-              { label: "Content Creator (WCC)", value: "wcc" },
-              { label: "Undangan Digital", value: "undangan" },
-              { label: "Hang Tags", value: "hangtags" }
-            ].map((tab) => (
-              <button
-                key={tab.value}
-                onClick={() => setPortfolioFilter(tab.value)}
-                className={`px-5 py-2 rounded-full text-sm font-bold transition-all cursor-pointer border-none ${
-                  portfolioFilter === tab.value
-                    ? "bg-[#D92525] text-white"
-                    : "bg-zinc-100 text-zinc-700 hover:bg-zinc-200"
-                }`}
-              >
-                {tab.label}
-              </button>
-            ))}
-          </div>
-        </motion.div>
+          <a href="#kontak" className="pb-[5px] border-b border-white/70 text-[10px] font-bold tracking-wider hover:text-[#ff5d6c] transition-colors">
+            LIHAT SEMUA KARYA ↗
+          </a>
+        </div>
 
-        {/* Gallery Grid */}
-        <div className="min-h-[500px]">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={portfolioFilter}
-              className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8"
-              initial={{ opacity: 0, y: 15 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: -15 }}
-              transition={{ duration: 0.3, ease: "easeInOut" }}
-            >
-              {filteredPortfolio.map((item) => (
-                <div 
-                  key={item.id} 
-                  className="group relative bg-zinc-50 rounded-3xl overflow-hidden border border-zinc-200/80 shadow-sm hover:shadow-lg transition-all duration-300"
-                >
-                  <div className="relative aspect-[4/3] w-full overflow-hidden bg-zinc-100">
-                    <img 
-                      src={item.image}
-                      alt={item.title}
-                      className="object-cover w-full h-full group-hover:scale-105 transition-transform duration-500"
-                    />
-                    <div className="absolute top-4 left-4">
-                      <span className="px-3 py-1 rounded-full text-xs font-bold bg-white/95 text-zinc-950 shadow-sm uppercase tracking-wide border border-zinc-200">
-                        {item.category === "wcc" ? "WCC" : item.category === "undangan" ? "Undangan" : "Hang Tag"}
-                      </span>
-                    </div>
-                  </div>
-                  <div className="p-6">
-                    <h4 className="text-lg font-bold text-zinc-950 mb-1">{item.title}</h4>
-                    <p className="text-zinc-600 text-sm font-medium">{item.desc}</p>
-                  </div>
-                </div>
-              ))}
-            </motion.div>
-          </AnimatePresence>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-[1.12fr_0.88fr_0.88fr] gap-[14px]">
+          {/* Project 1 */}
+          <figure className="min-h-[290px] sm:min-h-[380px] lg:min-h-[664px] overflow-hidden relative rounded-[14px] bg-[#333] group lg:row-span-2 sm:col-span-2 lg:col-span-1">
+            <img
+              src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1000&q=85"
+              alt="Pernikahan Anisa dan Rizky"
+              className="w-full h-full object-cover absolute inset-0 brightness-[0.72] group-hover:scale-[1.04] transition-transform duration-500"
+            />
+            <figcaption className="absolute inset-x-[18px] bottom-[17px] z-10">
+              <label className="inline-block mb-[8px] px-[6px] py-[4px] rounded-[3px] bg-white text-[#10101a] font-mono text-[7px] font-medium uppercase">
+                WEDDING CONTENT
+              </label>
+              <h3 className="m-0 text-[14px] font-bold text-white">Anisa &amp; Rizky — BTS</h3>
+              <p className="mt-[4px] mb-0 text-[#ddd] text-[9px]">Soft light, big emotions, one beautiful day.</p>
+            </figcaption>
+          </figure>
+
+          {/* Project 2 */}
+          <figure className="min-h-[230px] lg:min-h-[325px] overflow-hidden relative rounded-[14px] bg-[#333] group">
+            <img
+              src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=700&q=85"
+              alt="Undangan pernikahan"
+              className="w-full h-full object-cover absolute inset-0 brightness-[0.72] group-hover:scale-[1.04] transition-transform duration-500"
+            />
+            <figcaption className="absolute inset-x-[18px] bottom-[17px] z-10">
+              <label className="inline-block mb-[8px] px-[6px] py-[4px] rounded-[3px] bg-white text-[#10101a] font-mono text-[7px] font-medium uppercase">
+                DIGITAL WEB
+              </label>
+              <h3 className="m-0 text-[14px] font-bold text-white">The Elegance of Nara</h3>
+              <p className="mt-[4px] mb-0 text-[#ddd] text-[9px]">Modern web invitation.</p>
+            </figcaption>
+          </figure>
+
+          {/* Project 3 */}
+          <figure className="min-h-[230px] lg:min-h-[325px] overflow-hidden relative rounded-[14px] bg-[#333] group">
+            <img
+              src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=700&q=85"
+              alt="Detail cincin"
+              className="w-full h-full object-cover absolute inset-0 brightness-[0.72] group-hover:scale-[1.04] transition-transform duration-500"
+            />
+            <figcaption className="absolute inset-x-[18px] bottom-[17px] z-10">
+              <label className="inline-block mb-[8px] px-[6px] py-[4px] rounded-[3px] bg-white text-[#10101a] font-mono text-[7px] font-medium uppercase">
+                HANG TAGS
+              </label>
+              <h3 className="m-0 text-[14px] font-bold text-white">Golden Details</h3>
+              <p className="mt-[4px] mb-0 text-[#ddd] text-[9px]">For the little keepsakes.</p>
+            </figcaption>
+          </figure>
+
+          {/* Project 4 */}
+          <figure className="min-h-[230px] lg:min-h-[325px] overflow-hidden relative rounded-[14px] bg-[#333] group sm:col-span-2 lg:col-span-2">
+            <img
+              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=85"
+              alt="Pernikahan di taman"
+              className="w-full h-full object-cover absolute inset-0 brightness-[0.72] group-hover:scale-[1.04] transition-transform duration-500"
+            />
+            <figcaption className="absolute inset-x-[18px] bottom-[17px] z-10">
+              <label className="inline-block mb-[8px] px-[6px] py-[4px] rounded-[3px] bg-white text-[#10101a] font-mono text-[7px] font-medium uppercase">
+                WEDDING CONTENT
+              </label>
+              <h3 className="m-0 text-[14px] font-bold text-white">Intimate Garden Vows</h3>
+              <p className="mt-[4px] mb-0 text-[#ddd] text-[9px]">Unfiltered joy, carefully captured.</p>
+            </figcaption>
+          </figure>
         </div>
       </div>
     </section>

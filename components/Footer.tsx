@@ -2,7 +2,6 @@
 
 import React from "react";
 import Image from "next/image";
-import { MapPin, Mail as MailIcon, Phone, Instagram } from "lucide-react";
 
 interface FooterProps {
   handleScrollTo: (
@@ -13,138 +12,110 @@ interface FooterProps {
 
 export default function Footer({ handleScrollTo }: FooterProps) {
   return (
-    <footer className="bg-zinc-950 text-zinc-400 py-16 border-t border-zinc-900 mt-auto">
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
-        {/* Logo & About */}
-        <div className="md:col-span-2 flex flex-col gap-6">
-          <div className="flex items-center gap-2">
-            {/* White background logo box to make the logo pop on dark footer */}
-            <div className="bg-white p-3 rounded-2xl inline-block shadow-md">
-              <Image
-                src="/titip-momen-logo.png"
-                alt="titip.moment logo"
-                width={150}
-                height={45}
-                className="object-contain h-10 w-auto"
-              />
-            </div>
-          </div>
-          <p className="text-sm leading-relaxed max-w-sm font-medium">
-            Membantu calon pengantin mengabadikan momen pernikahan secara
-            Aesthetic dan mendistribusikan kebahagiaan lewat undangan digital
-            modern di Magetan, Jawa Timur.
+    <footer id="kontak" className="pt-[52px] pb-[18px] text-[#b8b6c2] bg-[#10101a] relative overflow-hidden">
+      {/* Clearly visible background photo overlay */}
+      <img
+        src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=90"
+        alt="Footer background overlay"
+        className="absolute inset-0 w-full h-full object-cover opacity-55 pointer-events-none brightness-90 contrast-110"
+      />
+      <div className="absolute inset-0 bg-[#10101a]/70 backdrop-brightness-75 pointer-events-none" />
+
+      <div className="relative z-10 w-[min(1180px,calc(100%-48px))] max-md:w-[min(100%-30px,1180px)] max-[1050px]:w-[min(100%-42px,900px)] mx-auto grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-[1.5fr_1fr_1fr_1fr] gap-[35px] lg:gap-[48px] pb-[45px]">
+        {/* Brand Col */}
+        <div className="sm:col-span-2 md:col-span-1 lg:col-span-1 max-sm:flex max-sm:flex-col max-sm:items-center max-sm:text-center">
+          <button
+            onClick={(e) => {
+              e.preventDefault();
+              window.scrollTo({ top: 0, behavior: "smooth" });
+            }}
+            className="p-0 border-none bg-transparent cursor-pointer text-left inline-block mb-3"
+          >
+            <Image 
+              src="/titip-momen-logo.png" 
+              alt="titip.moment logo" 
+              width={160} 
+              height={45} 
+              className="object-contain h-9 w-auto mx-auto"
+            />
+          </button>
+          <p className="max-w-[270px] text-[11px] leading-[1.7] mt-2 text-[#b8b6c2]">
+            Studio kreatif untuk kisah cinta yang ingin dikenang dengan cara lebih personal, lebih berani, dan lebih terasa.
           </p>
         </div>
 
-        {/* Quick Links */}
-        <div>
-          <h4 className="text-white font-bold text-sm mb-4 uppercase tracking-wider">
-            Navigasi
-          </h4>
-          <ul className="space-y-2 text-sm font-semibold flex flex-col items-start">
-            <li>
-              <button
-                onClick={(e) => {
-                  e.preventDefault();
-                  window.scrollTo({ top: 0, behavior: "smooth" });
-                }}
-                className="hover:text-white transition-colors cursor-pointer text-left border-none bg-transparent text-zinc-400 text-sm"
-              >
-                Beranda
-              </button>
-            </li>
-            <li>
-              <button
-                onClick={(e) => handleScrollTo(e, "services")}
-                className="hover:text-white transition-colors cursor-pointer text-left border-none bg-transparent text-zinc-400 text-sm"
-              >
+        {/* Explore */}
+        <div className="max-sm:text-center">
+          <h3 className="mt-[3px] mb-[15px] text-[#ffc6a4] font-mono text-[10px] font-medium uppercase">
+            Explore
+          </h3>
+          <ul className="p-0 m-0 list-none">
+            <li className="my-[9px] text-[11px]">
+              <a href="#services" onClick={(e) => handleScrollTo(e, "services")} className="hover:text-[#ff5d6c] transition-colors">
                 Layanan
-              </button>
+              </a>
             </li>
-            <li>
-              <button
-                onClick={(e) => handleScrollTo(e, "portfolio")}
-                className="hover:text-white transition-colors cursor-pointer text-left border-none bg-transparent text-zinc-400 text-sm"
-              >
-                Portfolio
-              </button>
+            <li className="my-[9px] text-[11px]">
+              <a href="#portfolio" onClick={(e) => handleScrollTo(e, "portfolio")} className="hover:text-[#ff5d6c] transition-colors">
+                Karya pilihan
+              </a>
             </li>
-            <li>
-              <button
-                onClick={(e) => handleScrollTo(e, "pricing")}
-                className="hover:text-white transition-colors cursor-pointer text-left border-none bg-transparent text-zinc-400 text-sm"
-              >
-                Pilihan Paket
-              </button>
-            </li>
-            <li>
-              <button
-                onClick={(e) => handleScrollTo(e, "faq")}
-                className="hover:text-white transition-colors cursor-pointer text-left border-none bg-transparent text-zinc-400 text-sm"
-              >
-                FAQ
-              </button>
+            <li className="my-[9px] text-[11px]">
+              <a href="#pricing" onClick={(e) => handleScrollTo(e, "pricing")} className="hover:text-[#ff5d6c] transition-colors">
+                Pilihan paket
+              </a>
             </li>
           </ul>
         </div>
 
-        {/* Contact Details */}
-        <div>
-          <h4 className="text-white font-bold text-sm mb-4 uppercase tracking-wider">
-            Kontak & Lokasi
-          </h4>
-          <p className="text-sm leading-relaxed mb-2 flex items-center gap-2 font-semibold">
-            <MapPin className="w-4 h-4 shrink-0 text-[#D92525]" /> Magetan, Jawa
-            Timur, Indonesia
-          </p>
-          <p className="text-sm mb-2 flex items-center gap-2 font-semibold">
-            <MailIcon className="w-4 h-4 shrink-0 text-[#D92525]" />{" "}
-            info@titipmoment.com
-          </p>
-          <p className="text-sm mb-2 flex items-center gap-2 font-semibold">
-            <Phone className="w-4 h-4 shrink-0 text-[#D92525]" /> WhatsApp: +62
-            857-0663-7146
-          </p>
-          <p className="text-sm flex items-center gap-2 font-semibold">
-            <Instagram className="w-4 h-4 shrink-0 text-[#D92525]" />
-            <a
-              href="https://www.instagram.com/titip.moment_mu/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="hover:text-white transition-colors"
-            >
-              Instagram: @titip.moment_mu
-            </a>
-          </p>
+        {/* Say hello */}
+        <div className="max-sm:text-center">
+          <h3 className="mt-[3px] mb-[15px] text-[#ffc6a4] font-mono text-[10px] font-medium uppercase">
+            Say hello
+          </h3>
+          <ul className="p-0 m-0 list-none">
+            <li className="my-[9px] text-[11px]">Magetan, Jawa Timur</li>
+            <li className="my-[9px] text-[11px]">
+              <a href="mailto:hello@titipmoment.com" className="hover:text-[#ff5d6c] transition-colors">
+                hello@titipmoment.com
+              </a>
+            </li>
+            <li className="my-[9px] text-[11px]">
+              <a 
+                href="https://wa.me/6285706637146" 
+                target="_blank" 
+                rel="noopener noreferrer" 
+                className="hover:text-[#ff5d6c] transition-colors"
+              >
+                +62 857-0663-7146
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        {/* Social */}
+        <div className="max-sm:text-center">
+          <h3 className="mt-[3px] mb-[15px] text-[#ffc6a4] font-mono text-[10px] font-medium uppercase">
+            Social
+          </h3>
+          <ul className="p-0 m-0 list-none">
+            <li className="my-[9px] text-[11px]">
+              <a href="https://www.instagram.com/titip.moment_mu/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ff5d6c] transition-colors">
+                Instagram
+              </a>
+            </li>
+            <li className="my-[9px] text-[11px]">
+              <a href="https://linktr.ee/DYFlie" target="_blank" rel="noopener noreferrer" className="hover:text-[#ff5d6c] transition-colors">
+                TikTok / Linktree
+              </a>
+            </li>
+          </ul>
         </div>
       </div>
 
-      <div className="max-w-7xl mx-auto px-6 pt-8 border-t border-zinc-900 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs font-medium">
-        <p>© {new Date().getFullYear()} titip.moment. All rights reserved.</p>
-        <div className="flex gap-4 font-semibold">
-          <a
-            href="https://www.instagram.com/titip.moment_mu/"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-white transition-colors"
-          >
-            Instagram
-          </a>
-          <a
-            href="https://linktr.ee/DYFlie"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hover:text-white transition-colors"
-          >
-            Linktree
-          </a>
-          <a href="#" className="hover:text-white transition-colors">
-            Kebijakan Privasi
-          </a>
-          <a href="#" className="hover:text-white transition-colors">
-            Syarat & Ketentuan
-          </a>
-        </div>
+      <div className="relative z-10 w-[min(1180px,calc(100%-48px))] max-md:w-[min(100%-30px,1180px)] max-[1050px]:w-[min(100%-42px,900px)] mx-auto flex justify-between max-sm:flex-col max-sm:items-center max-sm:text-center max-sm:gap-[7px] pt-[17px] border-t border-white/10 text-[#6f6d7b] font-mono text-[10px]">
+        <span>© 2026 TITIP.MOMENT — ALL RIGHTS RESERVED</span>
+        <span>MADE WITH ♥ IN MAGETAN</span>
       </div>
     </footer>
   );

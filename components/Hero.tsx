@@ -1,219 +1,113 @@
 "use client";
 
 import React from "react";
-import { Sparkles, Video, Mail } from "lucide-react";
-import { motion } from "framer-motion";
 
 interface HeroProps {
-  CONTACT_LINK: string;
   handleScrollTo: (
     e: React.MouseEvent<HTMLButtonElement | HTMLAnchorElement>,
     id: string,
   ) => void;
 }
 
-const fadeInUp = {
-  hidden: { opacity: 0, y: 30 },
-  visible: {
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.6, ease: "easeOut" as const },
-  },
-};
-
-const staggerContainer = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.15,
-    },
-  },
-};
-
-const slideInRight = {
-  hidden: { opacity: 0, x: 50 },
-  visible: {
-    opacity: 1,
-    x: 0,
-    transition: { duration: 0.7, ease: "easeOut" as const },
-  },
-};
-
-export default function Hero({ CONTACT_LINK, handleScrollTo }: HeroProps) {
+export default function Hero({ handleScrollTo }: HeroProps) {
   return (
-    <section
-      id="home"
-      className="relative pt-6 pb-16 md:pt-10 md:pb-24 overflow-hidden bg-gradient-to-b from-[#FAF8F5] to-white"
-    >
-      {/* Soft Background Blobs */}
-      <div className="absolute top-0 right-0 w-[300px] h-[300px] bg-red-100 rounded-full blur-[120px] opacity-65 -z-10 pointer-events-none" />
-      <div className="absolute bottom-10 left-10 w-[250px] h-[250px] bg-orange-100 rounded-full blur-[100px] opacity-50 -z-10 pointer-events-none" />
-
-      <div className="max-w-7xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-        {/* Text Content */}
-        <motion.div
-          className="lg:col-span-7 flex flex-col gap-6 text-center lg:text-left"
-          initial="hidden"
-          animate="visible"
-          variants={staggerContainer}
-        >
-          <motion.div
-            className="inline-flex self-center lg:self-start items-center gap-2 px-3.5 py-1.5 bg-red-50 text-[#D92525] rounded-full text-xs font-bold uppercase tracking-wider border border-red-100"
-            variants={fadeInUp}
-          >
-            <Sparkles className="w-3.5 h-3.5" /> Spesialis Momen Pernikahan
-            Aesthetic
-          </motion.div>
-
-          <motion.h1
-            className="text-4xl md:text-5xl lg:text-6xl font-extrabold text-zinc-950 tracking-tight leading-tight"
-            variants={fadeInUp}
-          >
-            Abadikan Setiap{" "}
-            <span className="text-[#D92525]">Momen Berharga</span> Pernikahanmu
-          </motion.h1>
-
-          <motion.p
-            className="text-base md:text-lg text-zinc-700 max-w-xl mx-auto lg:mx-0 leading-relaxed font-medium"
-            variants={fadeInUp}
-          >
-            Kami menghadirkan layanan{" "}
-            <strong className="text-zinc-900 font-bold">
-              Wedding Content Creator (WCC)
-            </strong>{" "}
-            Aesthetic,{" "}
-            <strong className="text-zinc-900 font-bold">
-              Undangan Digital Web Premium
-            </strong>
-            , serta{" "}
-            <strong className="text-zinc-900 font-bold">
-              Hang Tags Modern
-            </strong>{" "}
-            di Magetan & Jawa Timur.
-          </motion.p>
-
-          <motion.div
-            className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start pt-2"
-            variants={fadeInUp}
-          >
-            <a
-              href={CONTACT_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="bg-[#D92525] hover:bg-red-700 text-white px-8 py-4 rounded-full font-bold transition-all text-center shadow-lg hover:shadow-xl hover:-translate-y-0.5 cursor-pointer border-none block"
-            >
-              Pesan Sekarang
-            </a>
-            <button
-              onClick={(e) => handleScrollTo(e, "portfolio")}
-              className="bg-white hover:bg-zinc-50 border border-zinc-200 text-zinc-800 px-8 py-4 rounded-full font-bold transition-all text-center shadow-sm cursor-pointer"
-            >
-              Lihat Portfolio
-            </button>
-          </motion.div>
-
-          {/* Micro Stats */}
-          <motion.div
-            className="grid grid-cols-3 gap-6 pt-6 border-t border-zinc-200 mt-4 max-w-md mx-auto lg:mx-0"
-            variants={fadeInUp}
-          >
-            <div>
-              <p className="text-2xl font-black text-zinc-950">100%</p>
-              <p className="text-xs text-zinc-600 font-bold">
-                Aesthetic & Kreatif
-              </p>
+    <>
+      <section
+        id="home"
+        className="relative min-h-[700px] pt-[130px] pb-[55px] overflow-hidden text-white bg-[#10101a] [background:radial-gradient(circle_at_12%_94%,#3b213b55_0_2px,transparent_3px),radial-gradient(circle_at_16%_90%,#ffb3a955_0_3px,transparent_4px),radial-gradient(circle_at_88%_12%,#e5ddff22_0_2px,transparent_3px),#10101a] before:content-[''] before:absolute before:w-[630px] before:h-[630px] before:-right-[180px] before:-top-[180px] before:border before:border-white/15 before:rounded-full before:box-content before:[box-shadow:0_0_0_70px_#ffffff05,0_0_0_140px_#ffffff03] after:content-['✿'] after:absolute after:left-[4%] after:bottom-[9%] after:z-0 after:color-[#ffb3a9] after:opacity-20 after:font-serif after:text-[150px] after:leading-none after:-rotate-12 after:pointer-events-none"
+      >
+        {/* Aesthetic distinct background photo overlay for Hero */}
+        <img
+          src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1800&q=90"
+          alt="Hero background overlay"
+          className="absolute inset-0 w-full h-full object-cover opacity-45 pointer-events-none brightness-90 contrast-110"
+        />
+        <div className="absolute inset-0 bg-gradient-to-r from-[#10101a]/90 via-[#10101a]/75 to-[#10101a]/50 pointer-events-none" />
+        <div className="w-[min(1180px,calc(100%-48px))] max-md:w-[min(100%-30px,1180px)] max-[1050px]:w-[min(100%-42px,900px)] mx-auto relative z-10 grid grid-cols-1 md:grid-cols-[1fr_0.95fr] gap-[24px] md:gap-[50px] items-center">
+          {/* Copy section */}
+          <div className="flex flex-col items-start">
+            <span className="inline-flex items-center gap-[7px] px-[11px] py-[8px] border border-current rounded-full font-mono text-[10px] font-medium tracking-[0.6px] uppercase text-white">
+              <i className="w-[7px] h-[7px] rounded-full bg-current inline-block" /> A wedding storytelling studio
+            </span>
+            <h1 className="max-w-[650px] my-[22px] font-serif font-extrabold text-[clamp(48px,6vw,84px)] leading-[0.91] tracking-[-3px] max-md:tracking-[-2.8px]">
+              Not your usual <em className="italic font-normal text-[#ffc6a4]">wedding story.</em>
+            </h1>
+            <p className="max-w-[430px] text-[#c3c1ce] text-[13px] leading-[1.75]">
+              Kami merangkai setiap detik tulus dan sinematik menjadi video vertikal, Reels, serta momen candid yang akan terasa hidup jauh setelah hari pernikahanmu selesai.
+            </p>
+            <div className="flex gap-[10px] flex-wrap mt-[28px]">
+              <a
+                href="#pricing"
+                onClick={(e) => handleScrollTo(e, "pricing")}
+                className="inline-flex items-center justify-center gap-[12px] px-[19px] py-[14px] rounded-[10px] bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white text-[11px] font-extrabold transition-all hover:-translate-y-[2px]"
+              >
+                Temukan paketmu <b className="font-extrabold">→</b>
+              </a>
+              <a
+                href="#portfolio"
+                onClick={(e) => handleScrollTo(e, "portfolio")}
+                className="inline-flex items-center justify-center gap-[12px] px-[19px] py-[14px] rounded-[10px] bg-white/10 hover:bg-white hover:text-[#10101a] text-white text-[11px] font-extrabold transition-all shadow-[inset_0_0_0_1px_#ffffff42]"
+              >
+                Lihat karya terpilih
+              </a>
             </div>
-            <div>
-              <p className="text-2xl font-black text-zinc-950">Fast</p>
-              <p className="text-xs text-zinc-600 font-bold">
-                Pengerjaan Cepat
-              </p>
-            </div>
-            <div>
-              <p className="text-2xl font-black text-zinc-950">Magetan</p>
-              <p className="text-xs text-zinc-600 font-bold">
-                Jawa Timur & Sekitarnya
-              </p>
-            </div>
-          </motion.div>
-        </motion.div>
-
-        {/* Visual Showcase (Mockups) */}
-        <motion.div
-          className="lg:col-span-5 relative flex justify-center"
-          initial="hidden"
-          animate="visible"
-          variants={slideInRight}
-        >
-          <div className="relative w-full max-w-[340px] aspect-[9/16] bg-zinc-900 rounded-[40px] p-3 shadow-2xl border-4 border-zinc-800">
-            {/* Speaker / Notch */}
-            <div className="absolute top-6 left-1/2 -translate-x-1/2 w-24 h-4 bg-zinc-800 rounded-full z-20 flex items-center justify-center">
-              <span className="w-2 h-2 rounded-full bg-zinc-900" />
-            </div>
-
-            {/* Phone Content Screen */}
-            <div className="w-full h-full rounded-[30px] overflow-hidden relative bg-[#FAF8F5] select-none">
-              {/* Simulated Web Invitation Header */}
-              <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-transparent to-black/80 z-10" />
-
-              {/* Screen background */}
-              <img
-                src="https://images.unsplash.com/photo-1519741497674-611481863552?q=80&w=400&auto=format&fit=crop"
-                alt="Wedding BTS mockup"
-                className="object-cover w-full h-full"
-              />
-
-              {/* Simulated Content Overlay */}
-              <div className="absolute bottom-6 left-5 right-5 z-20 text-white flex flex-col gap-2">
-                <div className="bg-[#D92525] text-[10px] uppercase font-bold tracking-wider px-2 py-0.5 rounded self-start">
-                  Live Demo
-                </div>
-                <h4 className="text-lg font-bold leading-tight">
-                  Anisa & Rizky
-                </h4>
-                <p className="text-xs text-zinc-200">
-                  The Wedding | 12.12.2026
-                </p>
-
-                {/* Miniature RSVP Button */}
-                <div className="mt-2 py-2 bg-white/20 backdrop-blur text-center text-xs font-semibold rounded-full border border-white/20">
-                  Buka Undangan
-                </div>
+            <div className="flex items-center gap-[14px] mt-[54px] text-[#a6a4b3] text-[10px]">
+              <div className="flex">
+                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] first:ml-0 border-2 border-[#10101a] rounded-full bg-[#a0756c] text-white text-[7px]">AS</b>
+                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] border-2 border-[#10101a] rounded-full bg-[#6e88a3] text-white text-[7px]">RN</b>
+                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] border-2 border-[#10101a] rounded-full bg-[#84705b] text-white text-[7px]">LD</b>
               </div>
-            </div>
-
-            {/* Float badge 1 */}
-            <div className="absolute -top-2 -left-2 sm:-top-4 sm:-left-6 bg-white p-3.5 rounded-2xl shadow-lg border border-zinc-200 flex items-center gap-3 animate-bounce duration-1000 z-30">
-              <div className="w-8 h-8 rounded-full bg-red-100 flex items-center justify-center text-[#D92525]">
-                <Video className="w-4 h-4" />
-              </div>
-              <div>
-                <p className="text-[11px] text-zinc-600 font-bold leading-none">
-                  Wedding Content Creator
-                </p>
-                <p className="text-xs font-extrabold text-zinc-900 mt-1">
-                  Reels Ready
-                </p>
-              </div>
-            </div>
-
-            {/* Float badge 2 */}
-            <div className="absolute -bottom-2 -right-2 sm:-bottom-4 sm:-right-6 bg-white p-3.5 rounded-2xl shadow-lg border border-zinc-200 flex items-center gap-3 z-30">
-              <div className="w-8 h-8 rounded-full bg-orange-100 flex items-center justify-center text-orange-600">
-                <Mail className="w-4 h-4" />
-              </div>
-              <div>
-                <p className="text-[11px] text-zinc-600 font-bold leading-none">
-                  Undangan Web
-                </p>
-                <p className="text-xs font-extrabold text-zinc-900 mt-1">
-                  Interaktif & Musik
-                </p>
-              </div>
+              <span className="leading-tight">
+                Sudah menjadi bagian dari<br />100+ cerita bahagia
+              </span>
             </div>
           </div>
-        </motion.div>
+
+          {/* Visual Frames Section */}
+          <div className="h-[464px] max-md:h-[390px] relative max-md:mt-2 before:content-['✦__❀'] before:absolute before:top-[19%] before:-left-[5%] before:z-0 before:text-[#e5ddff] before:opacity-35 before:font-serif before:text-[42px] before:leading-none before:tracking-[16px] before:-rotate-12 before:pointer-events-none">
+            <div className="absolute right-[2px] max-md:right-[-3px] top-[40px] z-20 px-[13px] py-[11px] rounded-[8px] bg-[#e5ddff] text-[#1d1c29] text-[9px] font-extrabold rotate-[7deg] shadow-lg">
+              THEIR DAY, THEIR RULES.
+              <small className="block mt-[3px] font-mono text-[9px] font-normal">MAGETAN · EAST JAVA</small>
+            </div>
+            <div className="w-[300px] max-md:w-[260px] h-[405px] max-md:h-[360px] absolute top-0 right-[46px] max-md:right-[17px] z-10 overflow-hidden rounded-[150px_150px_16px_16px] border border-white/30">
+              <img
+                src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85"
+                alt="Pasangan pengantin"
+                className="w-full h-full object-cover brightness-90 saturate-90"
+              />
+            </div>
+            <div className="w-[150px] h-[190px] absolute bottom-0 left-[10px] max-md:left-0 z-10 overflow-hidden border-[8px] border-[#10101a] rounded-[75px_75px_10px_10px] shadow-[0_0_0_1px_#ffffff36]">
+              <img
+                src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=500&q=85"
+                alt="Detail pernikahan"
+                className="w-full h-full object-cover"
+              />
+            </div>
+            <b className="absolute bottom-[15px] right-0 z-10 text-[#ffc6a4] font-serif text-[54px] font-bold leading-none">✦</b>
+          </div>
+        </div>
+        <span className="hidden md:block absolute bottom-[17px] left-1/2 -translate-x-1/2 font-mono text-[9px] tracking-[1px] opacity-60">
+          SCROLL TO DISCOVER ↓
+        </span>
+      </section>
+
+      {/* Marquee Ticker */}
+      <div className="overflow-hidden py-[15px] bg-[#ff5d6c] text-white font-mono text-[11px] font-medium tracking-[0.4px]" aria-label="titip.moment wedding studio">
+        <div className="animate-marquee-track">
+          <span className="flex-none whitespace-nowrap pr-[24px]">
+            ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;
+          </span>
+          <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
+            ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;
+          </span>
+          <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
+            ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;
+          </span>
+          <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
+            ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;
+          </span>
+        </div>
       </div>
-    </section>
+    </>
   );
 }

@@ -1,107 +1,97 @@
 "use client";
 
 import React, { useState } from "react";
-import { Info, ChevronDown } from "lucide-react";
-import { motion } from "framer-motion";
-
-const fadeInUp = {
-  hidden: { opacity: 0, y: 30 },
-  visible: { opacity: 1, y: 0, transition: { duration: 0.6, ease: "easeOut" as const } }
-};
-
-const staggerContainer = {
-  hidden: {},
-  visible: {
-    transition: {
-      staggerChildren: 0.15
-    }
-  }
-};
+import { Plus } from "lucide-react";
 
 export default function Faq() {
-  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(null);
+  const [openIndex, setOpenIndex] = useState<number | null>(null);
 
   const faqs = [
     {
-      q: "Bagaimana cara kerja Wedding Content Creator (WCC)?",
-      a: "WCC bertugas mendokumentasikan momen-momen spontan di balik layar menggunakan HP premium (iPhone/Android High-end) agar hasilnya langsung dapat digunakan untuk media sosial seperti Reels atau TikTok. Kami bekerja sama berdampingan dengan vendor fotografer utama Anda tanpa mengganggu jalannya acara."
+      q: "Bagaimana cara memesan layanan WCC titip.moment?",
+      a: "Hubungi kami melalui WhatsApp, ceritakan tanggal dan konsep acara pernikahanmu, lalu kami akan mengonfirmasi ketersediaan jadwal tim WCC."
     },
     {
-      q: "Berapa lama proses pembuatan Undangan Digital?",
-      a: "Pengerjaan undangan digital web berkisar antara 2 sampai 4 hari kerja setelah semua data pernikahan (nama pengantin, foto, tanggal, dsb.) lengkap dikirimkan ke kami."
+      q: "Berapa lama proses hasil video WCC selesai?",
+      a: "Seluruh hasil video vertikal dan Reels yang sudah di-edit estetik akan selesai dalam 1–2 hari kerja, plus semua berkas foto/video asli (raw footage) dikirimkan via Google Drive."
     },
     {
-      q: "Apakah bisa request tema desain kustom untuk Hang Tags?",
-      a: "Tentu saja! Kami melayani pembuatan hang tags dengan desain kustom yang disesuaikan dengan tema utama warna dan gaya pernikahan Anda agar terlihat senada."
+      q: "Apa saja yang didapatkan di paket Wedding Content Creator?",
+      a: "Kamu mendapatkan 4–5 jam liputan khusus konten, 12 video vertikal siap posting, serta seluruh mentahan foto/video (raw moments) tanpa batasan."
     },
     {
-      q: "Di mana saja area jangkauan layanan titip.moment?",
-      a: "Untuk layanan fisik/on-site seperti Wedding Content Creator (WCC), kami melayani area Magetan, Jawa Timur, dan sekitarnya (seperti Madiun, Ponorogo, Ngawi). Sedangkan untuk Undangan Digital Web, kami dapat melayani pesanan dari seluruh Indonesia secara online."
+      q: "Apakah layanan WCC tersedia di luar area Magetan?",
+      a: "Tentu tersedia! Untuk acara di luar area Magetan (seperti Madiun, Ngawi, Ponorogo, dll), penyesuaian biaya transportasi akan didiskusikan terlebih dahulu secara akurat."
     }
   ];
 
-  return (
-    <section id="faq" className="py-24 bg-white border-t border-zinc-200/60">
-      <div className="max-w-4xl mx-auto px-6">
-        <motion.div 
-          className="text-center flex flex-col gap-3 mb-16"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={fadeInUp}
-        >
-          <span className="text-xs font-bold tracking-widest text-[#D92525] uppercase">Pertanyaan Umum</span>
-          <h2 className="text-3xl md:text-4xl font-extrabold text-zinc-950 tracking-tight">
-            Sering Ditanyakan (FAQ)
-          </h2>
-          <p className="text-zinc-700 font-medium">
-            Berikut adalah beberapa jawaban atas pertanyaan umum seputar layanan kami.
-          </p>
-        </motion.div>
+  const toggleFaq = (idx: number) => {
+    setOpenIndex(openIndex === idx ? null : idx);
+  };
 
-        <motion.div 
-          className="space-y-6"
-          initial="hidden"
-          whileInView="visible"
-          viewport={{ once: true, margin: "-100px" }}
-          variants={staggerContainer}
-        >
+  return (
+    <section id="faq" className="py-[70px] md:py-[104px] bg-[#f8f6f2] relative overflow-hidden">
+      {/* Aesthetic distinct background photo overlay */}
+      <img
+        src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1800&q=85"
+        alt="FAQ section background"
+        className="absolute inset-0 w-full h-full object-cover opacity-12 pointer-events-none mix-blend-multiply"
+      />
+      <div className="absolute top-0 inset-x-0 h-16 bg-gradient-to-b from-[#eceaf2] to-transparent pointer-events-none z-0" />
+
+      <div className="relative z-10 max-w-[840px] mx-auto px-[18px]">
+        <div className="text-center mb-[42px]">
+          <span className="inline-flex items-center gap-[7px] px-[12px] py-[6px] rounded-full bg-[#ff5d6c]/10 text-[#ff5d6c] font-mono text-[10px] font-bold tracking-[1.1px] uppercase mb-3">
+            ✦ Need to know
+          </span>
+          <h2 className="my-[10px] font-serif font-extrabold text-[clamp(40px,4.5vw,56px)] leading-none tracking-[-2.6px] text-[#1d1c29]">
+            Questions, answered.
+          </h2>
+          <p className="text-[#575565] text-[13px] font-medium max-w-[480px] mx-auto leading-relaxed">
+            Hal-hal kecil yang mungkin ingin kamu tanyakan sebelum memulai cerita bersama kami.
+          </p>
+        </div>
+
+        <div className="space-y-4">
           {faqs.map((faq, idx) => {
-            const isOpen = openFaqIndex === idx;
+            const isOpen = openIndex === idx;
             return (
-              <motion.div 
-                key={idx} 
-                className="bg-zinc-50 border border-zinc-200 rounded-2xl p-5 shadow-sm overflow-hidden"
-                variants={fadeInUp}
+              <div
+                key={idx}
+                className={`rounded-[18px] bg-white/95 backdrop-blur-sm border transition-all duration-300 overflow-hidden ${
+                  isOpen 
+                    ? "border-[#ff5d6c]/40 shadow-[0_8px_30px_rgba(255,93,108,0.1)]" 
+                    : "border-[#e8e6ed] shadow-[0_4px_20px_rgba(0,0,0,0.03)] hover:shadow-[0_8px_30px_rgba(0,0,0,0.06)]"
+                }`}
               >
                 <button
-                  onClick={() => setOpenFaqIndex(isOpen ? null : idx)}
-                  className="w-full flex items-center justify-between text-left focus:outline-none cursor-pointer border-none bg-transparent"
+                  onClick={() => toggleFaq(idx)}
+                  className="w-full text-left p-[14px_20px] text-[13px] md:text-[14px] font-bold text-[#1d1c29] flex items-center justify-between select-none border-none bg-transparent cursor-pointer"
                 >
-                  <h4 className="text-base font-extrabold text-zinc-950 flex items-center gap-2.5 pr-4 select-none">
-                    <Info className="w-4 h-4 text-[#D92525] shrink-0" />
+                  <span className={`flex items-center gap-2.5 pr-4 transition-colors duration-300 ${isOpen ? "text-[#ff5d6c]" : ""}`}>
+                    <span className={`w-2 h-2 rounded-full transition-colors duration-300 ${isOpen ? "bg-[#ff5d6c]" : "bg-[#ff5d6c]/60"}`} />
                     {faq.q}
-                  </h4>
-                  <ChevronDown 
-                    className={`w-5 h-5 text-zinc-500 transition-transform duration-300 shrink-0 ${
-                      isOpen ? "rotate-180 text-[#D92525]" : ""
-                    }`} 
-                  />
+                  </span>
+                  <span className={`w-7 h-7 rounded-full flex items-center justify-center transition-all duration-300 shrink-0 ${
+                    isOpen ? "bg-[#ff5d6c] text-white rotate-45" : "bg-[#f8f6f2] text-[#ff5d6c]"
+                  }`}>
+                    <Plus className="w-3.5 h-3.5 transition-transform duration-300" />
+                  </span>
                 </button>
-                <motion.div
-                  initial={false}
-                  animate={{ height: isOpen ? "auto" : 0, opacity: isOpen ? 1 : 0 }}
-                  transition={{ duration: 0.25, ease: "easeInOut" }}
-                  className="overflow-hidden"
+                
+                <div 
+                  className={`grid transition-all duration-300 ease-in-out ${
+                    isOpen ? "grid-rows-[1fr] opacity-100 pb-[16px] px-[20px]" : "grid-rows-[0fr] opacity-0 pb-0 px-[20px]"
+                  }`}
                 >
-                  <p className="text-sm text-zinc-700 font-semibold leading-relaxed pl-6.5 pt-3.5 border-t border-zinc-200/50 mt-3.5">
+                  <div className="overflow-hidden border-t border-[#f3f2f6] pt-2.5 text-[#575565] text-[12px] md:text-[13px] leading-[1.65]">
                     {faq.a}
-                  </p>
-                </motion.div>
-              </motion.div>
+                  </div>
+                </div>
+              </div>
             );
           })}
-        </motion.div>
+        </div>
       </div>
     </section>
   );
