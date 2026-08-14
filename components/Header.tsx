@@ -93,7 +93,7 @@ export default function Header({ activeSection, handleScrollTo, CONTACT_LINK }: 
               href={CONTACT_LINK}
               target="_blank"
               rel="noopener noreferrer"
-              className="hidden md:inline-flex items-center justify-center gap-2 px-4 py-2.5 lg:px-5 lg:py-3.5 rounded-xl bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white text-[11px] lg:text-[13px] font-extrabold transition-all hover:-translate-y-0.5 shadow-md"
+              className="hidden md:inline-flex items-center justify-center gap-2 px-4 py-2.5 lg:px-5 lg:py-3.5 rounded-xl bg-[#d92c3f] hover:bg-[#c02133] text-white text-[11px] lg:text-[13px] font-extrabold transition-all hover:-translate-y-0.5 shadow-md"
             >
               Mulai Ceritamu
             </a>
@@ -170,7 +170,7 @@ export default function Header({ activeSection, handleScrollTo, CONTACT_LINK }: 
             href={CONTACT_LINK}
             target="_blank"
             rel="noopener noreferrer"
-            className="w-full inline-flex items-center justify-center py-3.5 rounded-xl bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white font-extrabold text-sm transition-colors shadow-md"
+            className="w-full inline-flex items-center justify-center py-3.5 rounded-xl bg-[#d92c3f] hover:bg-[#c02133] text-white font-extrabold text-sm transition-colors shadow-md"
           >
             Mulai Ceritamu
           </a>

@@ -115,7 +115,7 @@ export default function Footer({ handleScrollTo }: FooterProps) {
         </div>
       </div>
 
-      <div className="relative z-10 w-[min(1180px,calc(100%-48px))] max-md:w-[min(100%-30px,1180px)] max-[1050px]:w-[min(100%-42px,900px)] mx-auto flex justify-between max-sm:flex-col max-sm:items-center max-sm:text-center max-sm:gap-[7px] pt-[17px] border-t border-white/10 text-[#6f6d7b] font-mono text-[10px]">
+      <div className="relative z-10 w-[min(1180px,calc(100%-48px))] max-md:w-[min(100%-30px,1180px)] max-[1050px]:w-[min(100%-42px,900px)] mx-auto flex justify-between max-sm:flex-col max-sm:items-center max-sm:text-center max-sm:gap-[7px] pt-[17px] border-t border-white/10 text-[#a8a6b4] font-mono text-[10px]">
         <span>© 2026 TITIP.MOMENT — ALL RIGHTS RESERVED</span>
         <span>MADE WITH ♥ IN MAGETAN</span>
       </div>

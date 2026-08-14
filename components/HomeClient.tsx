@@ -103,9 +103,9 @@ export default function HomeClient() {
       {/* Floating Scroll to Top button matching design specs */}
       <button
         onClick={scrollToTop}
-        className={`fixed right-[20px] bottom-[20px] z-50 w-[37px] h-[37px] rounded-full bg-[#ff5d6c] text-white text-[18px] flex items-center justify-center border-none shadow-md cursor-pointer transition-all duration-200 ${
+        className={`fixed right-[20px] bottom-[20px] z-50 w-[37px] h-[37px] rounded-full bg-[#d92c3f] text-white text-[18px] flex items-center justify-center border-none shadow-md cursor-pointer transition-all duration-200 ${
           showScrollTop
-            ? "opacity-100 pointer-events-auto hover:bg-[#ea4e5e] hover:-translate-y-0.5"
+            ? "opacity-100 pointer-events-auto hover:bg-[#c02133] hover:-translate-y-0.5"
             : "opacity-0 pointer-events-none"
         }`}
         aria-label="Ke atas"

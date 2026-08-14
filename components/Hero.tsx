@@ -43,7 +43,7 @@ export default function Hero({ handleScrollTo }: HeroProps) {
               <a
                 href="#pricing"
                 onClick={(e) => handleScrollTo(e, "pricing")}
-                className="inline-flex items-center justify-center gap-[12px] px-[19px] py-[14px] rounded-[10px] bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white text-[11px] font-extrabold transition-all hover:-translate-y-[2px]"
+                className="inline-flex items-center justify-center gap-[12px] px-[19px] py-[14px] rounded-[10px] bg-[#d92c3f] hover:bg-[#c02133] text-white text-[11px] font-extrabold transition-all hover:-translate-y-[2px]"
               >
                 Temukan paketmu <b className="font-extrabold">→</b>
               </a>
@@ -55,11 +55,11 @@ export default function Hero({ handleScrollTo }: HeroProps) {
                 Lihat karya terpilih
               </a>
             </div>
-            <div className="flex items-center gap-[14px] mt-[54px] text-[#a6a4b3] text-[10px]">
+            <div className="flex items-center gap-[14px] mt-[54px] text-[#c3c1ce] text-[10px]">
               <div className="flex">
-                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] first:ml-0 border-2 border-[#10101a] rounded-full bg-[#a0756c] text-white text-[7px]">AS</b>
-                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] border-2 border-[#10101a] rounded-full bg-[#6e88a3] text-white text-[7px]">RN</b>
-                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] border-2 border-[#10101a] rounded-full bg-[#84705b] text-white text-[7px]">LD</b>
+                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] first:ml-0 border-2 border-[#10101a] rounded-full bg-[#ffc6a4] text-[#10101a] text-[8px] font-black">AS</b>
+                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] border-2 border-[#10101a] rounded-full bg-[#e5ddff] text-[#10101a] text-[8px] font-black">RN</b>
+                <b className="grid place-items-center w-[29px] h-[29px] -ml-[6px] border-2 border-[#10101a] rounded-full bg-[#dedde6] text-[#10101a] text-[8px] font-black">LD</b>
               </div>
               <span className="leading-tight">
                 Sudah menjadi bagian dari<br />100+ cerita bahagia
@@ -94,13 +94,13 @@ export default function Hero({ handleScrollTo }: HeroProps) {
             <b className="absolute bottom-[15px] right-0 z-10 text-[#ffc6a4] font-serif text-[54px] font-bold leading-none">✦</b>
           </div>
         </div>
-        <span className="hidden md:block absolute bottom-[17px] left-1/2 -translate-x-1/2 font-mono text-[9px] tracking-[1px] opacity-60">
+        <span className="hidden md:block absolute bottom-[17px] left-1/2 -translate-x-1/2 font-mono text-[9px] tracking-[1px] text-[#c3c1ce] font-medium">
           SCROLL TO DISCOVER ↓
         </span>
       </section>
 
       {/* Marquee Ticker */}
-      <div className="overflow-hidden py-[15px] bg-[#ff5d6c] text-white font-mono text-[11px] font-medium tracking-[0.4px]" aria-label="titip.moment wedding studio">
+      <div className="overflow-hidden py-[15px] bg-[#d92c3f] text-white font-mono text-[11px] font-semibold tracking-[0.4px]" aria-label="titip.moment wedding studio">
         <div className="animate-marquee-track">
           <span className="flex-none whitespace-nowrap pr-[24px]">
             ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;

@@ -11,15 +11,15 @@ export default function Services() {
       <div className="w-[min(1180px,calc(100%-48px))] max-md:w-[min(100%-30px,1180px)] max-[1050px]:w-[min(100%-42px,900px)] mx-auto relative z-10">
         {/* Intro */}
         <div className="grid grid-cols-1 md:grid-cols-[0.7fr_1.3fr] gap-[35px] items-start">
-          <span className="font-mono text-[10px] font-medium tracking-[1.1px] uppercase text-[#ff5d6c]">
+          <span className="font-mono text-[10px] font-bold tracking-[1.1px] uppercase text-[#b82e3c]">
             01 — Apa yang kami buat
           </span>
           <div>
             <h2 className="max-w-[760px] m-0 font-serif font-extrabold text-[clamp(35px,4.3vw,58px)] leading-[1.04] tracking-[-2.6px]">
-              Setiap cinta punya bahasa. Kami bantu bicara lewat <em className="italic text-[#ff5d6c]">visual.</em>
+              Setiap cinta punya bahasa. Kami bantu bicara lewat <em className="italic text-[#b82e3c]">visual.</em>
             </h2>
           </div>
-          <p className="md:col-start-2 max-w-[500px] mt-[3px] mb-0 text-[#777586] text-[13px] leading-[1.75]">
+          <p className="md:col-start-2 max-w-[500px] mt-[3px] mb-0 text-[#4e4c5b] text-[13px] leading-[1.75]">
             Dari momen spontan yang tertangkap kamera, persiapan akad, hingga atmosfer hangat saat resepsi, semua terekam dengan rasa dan perhatian penuh pada setiap detail.
           </p>
         </div>
@@ -45,7 +45,7 @@ export default function Services() {
               <p className="m-0 text-[#bbb9c6] text-[10px] leading-[1.6]">
                 Reels, video pendek, dan konten behind the scenes yang terasa jujur, hangat, dan sepenuhnya milikmu.
               </p>
-              <a href="#pricing" className="grid place-items-center w-[43px] h-[43px] mt-auto rounded-full bg-[#ff5d6c] text-white text-[18px] hover:scale-105 transition-transform">
+              <a href="#pricing" aria-label="Lihat paket harga" className="grid place-items-center w-[43px] h-[43px] mt-auto rounded-full bg-[#d92c3f] hover:bg-[#c02133] text-white text-[18px] hover:scale-105 transition-transform">
                 ↗
               </a>
             </div>
@@ -101,7 +101,7 @@ export default function Services() {
           </article>
 
           {/* Tile E */}
-          <article className="p-[22px] rounded-[16px] bg-[#ff5d6c] text-white relative overflow-hidden min-h-[195px] group">
+          <article className="p-[22px] rounded-[16px] bg-[#d92c3f] text-white relative overflow-hidden min-h-[195px] group">
             <Image
               src="/images/wedding-detail.jpg"
               alt="Made with love background"
