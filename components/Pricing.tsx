@@ -33,24 +33,24 @@ export default function Pricing({ CONTACT_LINK }: PricingProps) {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-[15px]">
-          {/* Plan 1 - Featured / Active */}
-          <article className="min-h-[365px] p-[22px] border border-[#1d1c29] rounded-[15px] bg-[#1d1c29] text-white flex flex-col justify-between md:col-span-2 lg:col-span-1">
+          {/* Paket 1 */}
+          <article className="min-h-[365px] p-[22px] border border-[#dedce2] rounded-[15px] bg-[#f7f6f8] text-[#1d1c29] flex flex-col justify-between">
             <div>
               <span className="font-mono text-[10px] font-medium tracking-[1.1px] uppercase text-[#ff5d6c]">
-                STARTER STORY
+                ESSENTIAL
               </span>
-              <h3 className="my-[9px] text-[15px] font-bold">Wedding Content Creator</h3>
+              <h3 className="my-[9px] text-[15px] font-bold">Paket 1</h3>
               <div className="text-[27px] font-extrabold tracking-[-1.5px]">
-                350K <small className="text-[9px] font-normal tracking-normal">/ event</small>
+                150K <small className="text-[9px] font-normal tracking-normal">/ event</small>
               </div>
-              <p className="min-h-[42px] my-3 text-[#c3c1ce] text-[10px] leading-[1.55]">
-                Untuk kamu yang ingin menyimpan momen tulus tanpa ribet.
+              <p className="min-h-[42px] my-3 text-[#777586] text-[10px] leading-[1.55]">
+                Untuk momen esensial yang ingin diabadikan dengan indah.
               </p>
               <ul className="p-0 my-[15px] list-none text-[9px] leading-[2]">
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">4–5 jam coverage</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">12 video vertikal estetik</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Raw moments via Drive</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Editing 1–2 hari</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">1 Video recap</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">2 Konten</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">3 Jam standby</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Google Drive</li>
               </ul>
             </div>
             <a
@@ -59,59 +59,82 @@ export default function Pricing({ CONTACT_LINK }: PricingProps) {
               rel="noopener noreferrer"
               className="w-full mt-[6px] p-[11px] rounded-[10px] bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white text-[9px] font-extrabold text-center transition-all inline-block"
             >
-              Pilih paket ini →
+              Pilih Paket 1 →
             </a>
           </article>
 
-          {/* Plan 2 - Coming Soon */}
-          <article className="min-h-[365px] p-[22px] border border-[#dedce2] rounded-[15px] bg-[#f7f6f8] text-[#1d1c29] flex flex-col justify-between relative overflow-hidden after:content-['COMING_SOON'] after:absolute after:top-[18px] after:-right-[30px] after:px-[34px] after:py-[7px] after:bg-[#ff5d6c] after:text-white after:font-mono after:text-[8px] after:font-bold after:tracking-[0.7px] after:rotate-45">
+          {/* Paket 2 */}
+          <article className="min-h-[365px] p-[22px] border border-[#1d1c29] rounded-[15px] bg-[#1d1c29] text-white flex flex-col justify-between relative transform lg:-translate-y-2 lg:shadow-xl">
             <div>
               <span className="font-mono text-[10px] font-medium tracking-[1.1px] uppercase text-[#ff5d6c]">
                 MOST LOVED
               </span>
-              <h3 className="my-[9px] text-[15px] font-bold">Undangan Digital Premium</h3>
+              <h3 className="my-[9px] text-[15px] font-bold">Paket 2</h3>
               <div className="text-[27px] font-extrabold tracking-[-1.5px]">
-                99K <small className="text-[9px] font-normal tracking-normal">/ link</small>
+                250K <small className="text-[9px] font-normal tracking-normal">/ event</small>
               </div>
-              <p className="min-h-[42px] my-3 text-[#777586] text-[10px] leading-[1.55]">
-                Undangan interaktif untuk membuat tamu ikut merasakan ceritamu.
+              <p className="min-h-[42px] my-3 text-[#c3c1ce] text-[10px] leading-[1.55]">
+                Pilihan terfavorit untuk meliput momen pernikahanmu.
               </p>
               <ul className="p-0 my-[15px] list-none text-[9px] leading-[2]">
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Nama tamu unlimited</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">RSVP &amp; Google Maps</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Galeri foto dan musik</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Aktif selama 1 tahun</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">1 Vid prepare, 1 recap, 1 adat</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">2 Vid trend, 1 decor</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">4 Jam standby</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Google Drive</li>
               </ul>
             </div>
-            <span className="w-full mt-[6px] p-[11px] rounded-[10px] bg-[#a8a6af] text-white text-[9px] font-extrabold text-center inline-block pointer-events-none">
-              Segera Hadir
-            </span>
+            <a
+              href={CONTACT_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full mt-[6px] p-[11px] rounded-[10px] bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white text-[9px] font-extrabold text-center transition-all inline-block"
+            >
+              Pilih Paket 2 →
+            </a>
           </article>
 
-          {/* Plan 3 - Coming Soon */}
-          <article className="min-h-[365px] p-[22px] border border-[#dedce2] rounded-[15px] bg-[#f7f6f8] text-[#1d1c29] flex flex-col justify-between relative overflow-hidden after:content-['COMING_SOON'] after:absolute after:top-[18px] after:-right-[30px] after:px-[34px] after:py-[7px] after:bg-[#ff5d6c] after:text-white after:font-mono after:text-[8px] after:font-bold after:tracking-[0.7px] after:rotate-45">
+          {/* Paket 3 */}
+          <article className="min-h-[365px] p-[22px] border border-[#dedce2] rounded-[15px] bg-[#f7f6f8] text-[#1d1c29] flex flex-col justify-between">
             <div>
               <span className="font-mono text-[10px] font-medium tracking-[1.1px] uppercase text-[#ff5d6c]">
-                KEEPSAKE DETAIL
+                COMPREHENSIVE
               </span>
-              <h3 className="my-[9px] text-[15px] font-bold">Hang Tags &amp; Card</h3>
+              <h3 className="my-[9px] text-[15px] font-bold">Paket 3</h3>
               <div className="text-[27px] font-extrabold tracking-[-1.5px]">
-                75K <small className="text-[9px] font-normal tracking-normal">/ 100 pcs</small>
+                350K <small className="text-[9px] font-normal tracking-normal">/ event</small>
               </div>
               <p className="min-h-[42px] my-3 text-[#777586] text-[10px] leading-[1.55]">
-                Sentuhan fisik yang menjadi bagian kecil dari memori besar.
+                Liputan penuh untuk semua prosesi di hari bahagiamu.
               </p>
               <ul className="p-0 my-[15px] list-none text-[9px] leading-[2]">
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Desain sesuai tema</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Art paper / linen premium</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Cutting &amp; tali pilihan</li>
-                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">Proses 3–5 hari</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">2 Vid prepare, 1 recap, 1 beauty</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">1 Vid akad, 1 adat, 1 decor</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">2 Video trend</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">7 Jam standby</li>
+                <li className="before:content-['✦'] before:mr-[7px] before:text-[#ff5d6c]">All Google Drive</li>
               </ul>
             </div>
-            <span className="w-full mt-[6px] p-[11px] rounded-[10px] bg-[#a8a6af] text-white text-[9px] font-extrabold text-center inline-block pointer-events-none">
-              Segera Hadir
-            </span>
+            <a
+              href={CONTACT_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full mt-[6px] p-[11px] rounded-[10px] bg-[#ff5d6c] hover:bg-[#ea4e5e] text-white text-[9px] font-extrabold text-center transition-all inline-block"
+            >
+              Pilih Paket 3 →
+            </a>
           </article>
+        </div>
+
+        {/* Additional Notes */}
+        <div className="mt-[40px] p-[20px] rounded-[15px] bg-white border border-[#dedce2] shadow-sm">
+          <h4 className="text-[12px] font-bold mb-[12px] text-[#1d1c29] flex items-center gap-[6px]">
+            <span className="text-[#ff5d6c]">✦</span> Catatan Penting
+          </h4>
+          <ul className="text-[10px] text-[#777586] space-y-[6px] font-medium">
+            <li>• Menggunakan device <strong className="text-[#1d1c29]">iPhone 11 Pro</strong>.</li>
+            <li>• Untuk lokasi di <strong className="text-[#1d1c29]">luar Magetan</strong>, + ongkir.</li>
+            <li>• Bonus editan (<strong className="text-[#1d1c29]">opsional</strong>).</li>
+          </ul>
         </div>
       </div>
     </section>

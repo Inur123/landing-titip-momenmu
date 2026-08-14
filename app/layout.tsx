@@ -8,20 +8,21 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "titip.moment | Wedding Content Creator & Undangan Digital Magetan",
+  title: "titip.moment | Wedding Content Creator Magetan — Video Pernikahan Estetik",
   description:
-    "Spesialis Wedding Content Creator (WCC), Undangan Web Digital Premium, & Hang Tags Modern di Magetan & Jawa Timur. Abadikan momen pernikahanmu secara Aesthetic.",
+    "Jasa Wedding Content Creator (WCC) profesional di Magetan, Jawa Timur. Paket mulai 150K — video recap, prepare, akad, adat, trend & decor untuk pernikahanmu. Hasil estetik via iPhone 11 Pro.",
   keywords: [
     "wedding content creator",
     "wedding content creator magetan",
     "wcc magetan",
-    "undangan digital magetan",
-    "undangan digital premium",
-    "undangan digital web",
-    "hang tags souvenir",
+    "jasa video pernikahan magetan",
+    "video wedding estetik",
+    "content creator pernikahan jawa timur",
     "titip moment",
-    "content creator pernikahan",
-    "souvenir tags magetan",
+    "video reels wedding",
+    "jasa wcc murah magetan",
+    "video pernikahan iphone",
+    "wedding videographer magetan",
   ],
   icons: {
     icon: "/titip-momen-logo.png",
@@ -29,22 +30,22 @@ export const metadata: Metadata = {
   authors: [{ name: "titip.moment" }],
   creator: "titip.moment",
   publisher: "titip.moment",
-  metadataBase: new URL("https://landing-titip-momenmu.vercel.app/"), // Ganti dengan domain produksi resmi nanti jika sudah dideploy
+  metadataBase: new URL("https://landing-titip-momenmu.vercel.app/"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
-    title: "titip.moment | Wedding Content Creator & Undangan Digital Magetan",
+    title: "titip.moment | Wedding Content Creator Magetan",
     description:
-      "Abadikan momen pernikahanmu secara Aesthetic. Layanan WCC, Undangan Web Digital Premium, & Hang Tags Modern di Magetan & Jawa Timur.",
+      "Abadikan momen pernikahanmu secara estetik bersama titip.moment — Wedding Content Creator di Magetan, Jawa Timur. Paket mulai 150K.",
     url: "https://landing-titip-momenmu.vercel.app/",
     siteName: "titip.moment",
     images: [
       {
-        url: "/titip-momen-logo.png",
+        url: "/og-banner.jpg",
         width: 1200,
         height: 630,
-        alt: "titip.moment Wedding Content Creator & Undangan Digital",
+        alt: "titip.moment — Wedding Content Creator Magetan, Jawa Timur",
       },
     ],
     locale: "id_ID",
@@ -52,10 +53,10 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "titip.moment | Wedding Content Creator & Undangan Digital Magetan",
+    title: "titip.moment | Wedding Content Creator Magetan",
     description:
-      "Abadikan momen pernikahanmu secara Aesthetic. Layanan WCC, Undangan Web Digital Premium, & Hang Tags Modern.",
-    images: ["/titip-momen-logo.png"],
+      "Jasa Wedding Content Creator profesional di Magetan. Video recap, prepare, akad & trend estetik untuk pernikahanmu. Paket mulai 150K.",
+    images: ["/og-banner.jpg"],
   },
   robots: {
     index: true,
@@ -67,6 +68,12 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
       "max-snippet": -1,
     },
+  },
+  other: {
+    "geo.region": "ID-JI",
+    "geo.placename": "Magetan",
+    "geo.position": "-7.6389;111.3297",
+    "ICBM": "-7.6389, 111.3297",
   },
 };
 

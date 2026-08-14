@@ -80,7 +80,7 @@ export default function Home() {
     "@context": "https://schema.org",
     "@type": "LocalBusiness",
     name: "titip.moment",
-    image: "https://landing-titip-momenmu.vercel.app/titip-momen-logo.png",
+    image: "https://landing-titip-momenmu.vercel.app/og-banner.jpg",
     telephone: "+6285706637146",
     url: "https://landing-titip-momenmu.vercel.app/",
     address: {
@@ -90,8 +90,60 @@ export default function Home() {
       addressCountry: "ID",
     },
     description:
-      "Spesialis Wedding Content Creator (WCC), Undangan Web Digital Premium, & Hang Tags Modern di Magetan, Jawa Timur.",
-    priceRange: "RP",
+      "Jasa Wedding Content Creator (WCC) profesional di Magetan, Jawa Timur. Video recap, prepare, akad, adat, trend & decor untuk pernikahanmu. Paket mulai 150K.",
+    priceRange: "Rp150.000 - Rp350.000",
+    areaServed: {
+      "@type": "GeoCircle",
+      geoMidpoint: {
+        "@type": "GeoCoordinates",
+        latitude: -7.6389,
+        longitude: 111.3297,
+      },
+      geoRadius: "50000",
+    },
+    sameAs: [
+      "https://www.instagram.com/titip.moment_mu/",
+      "https://linktr.ee/DYFlie",
+    ],
+  };
+
+  const faqJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    mainEntity: [
+      {
+        "@type": "Question",
+        name: "Bagaimana cara memesan layanan WCC titip.moment?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Hubungi kami melalui WhatsApp, ceritakan tanggal dan konsep acara pernikahanmu, lalu kami akan mengonfirmasi ketersediaan jadwal tim WCC.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Berapa lama proses hasil video WCC selesai?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Seluruh hasil video vertikal dan Reels yang sudah di-edit estetik akan selesai dalam 1–2 hari kerja, plus semua berkas foto/video asli (raw footage) dikirimkan via Google Drive.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Apa saja paket Wedding Content Creator yang tersedia?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Tersedia 3 paket: Paket 1 (150K) — 1 video recap, 2 konten, 3 jam standby; Paket 2 (250K) — 1 video prepare, 1 recap, 1 adat, 2 trend, 1 decor, 4 jam standby; Paket 3 (350K) — 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 trend, 7 jam standby. Semua paket termasuk Google Drive.",
+        },
+      },
+      {
+        "@type": "Question",
+        name: "Apakah layanan WCC tersedia di luar area Magetan?",
+        acceptedAnswer: {
+          "@type": "Answer",
+          text: "Tentu tersedia! Untuk acara di luar area Magetan (seperti Madiun, Ngawi, Ponorogo, dll), akan dikenakan tambahan biaya ongkir yang didiskusikan terlebih dahulu.",
+        },
+      },
+    ],
   };
 
   return (
@@ -99,6 +151,10 @@ export default function Home() {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
       />
 
       <Header

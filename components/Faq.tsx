@@ -16,12 +16,12 @@ export default function Faq() {
       a: "Seluruh hasil video vertikal dan Reels yang sudah di-edit estetik akan selesai dalam 1–2 hari kerja, plus semua berkas foto/video asli (raw footage) dikirimkan via Google Drive."
     },
     {
-      q: "Apa saja yang didapatkan di paket Wedding Content Creator?",
-      a: "Kamu mendapatkan 4–5 jam liputan khusus konten, 12 video vertikal siap posting, serta seluruh mentahan foto/video (raw moments) tanpa batasan."
+      q: "Apa saja paket Wedding Content Creator yang tersedia?",
+      a: "Tersedia 3 paket: Paket 1 (150K) — 1 video recap, 2 konten, 3 jam standby + Google Drive. Paket 2 (250K) — 1 video prepare, 1 recap, 1 adat, 2 trend, 1 decor, 4 jam standby + Google Drive. Paket 3 (350K) — 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 video trend, 7 jam standby + all Google Drive. Semua paket menggunakan iPhone 11 Pro."
     },
     {
       q: "Apakah layanan WCC tersedia di luar area Magetan?",
-      a: "Tentu tersedia! Untuk acara di luar area Magetan (seperti Madiun, Ngawi, Ponorogo, dll), penyesuaian biaya transportasi akan didiskusikan terlebih dahulu secara akurat."
+      a: "Tentu tersedia! Untuk acara di luar area Magetan (seperti Madiun, Ngawi, Ponorogo, dll), akan dikenakan tambahan biaya ongkir yang didiskusikan terlebih dahulu."
     }
   ];
 
