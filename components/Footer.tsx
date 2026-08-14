@@ -14,10 +14,12 @@ export default function Footer({ handleScrollTo }: FooterProps) {
   return (
     <footer id="kontak" className="pt-[52px] pb-[18px] text-[#b8b6c2] bg-[#10101a] relative overflow-hidden">
       {/* Clearly visible background photo overlay */}
-      <img
-        src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=90"
+      <Image
+        src="/images/wedding-preparation.jpg"
         alt="Footer background overlay"
-        className="absolute inset-0 w-full h-full object-cover opacity-55 pointer-events-none brightness-90 contrast-110"
+        fill
+        sizes="100vw"
+        className="object-cover opacity-55 pointer-events-none brightness-90 contrast-110"
       />
       <div className="absolute inset-0 bg-[#10101a]/70 backdrop-brightness-75 pointer-events-none" />
 

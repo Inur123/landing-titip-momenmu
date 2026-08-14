@@ -1,15 +1,18 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 export default function Testimonials() {
   return (
     <section id="cerita" className="py-[70px] md:py-[104px] bg-[#eceaf2] relative overflow-hidden">
       {/* Aesthetic distinct background photo overlay with smooth fade edges */}
-      <img
-        src="https://images.unsplash.com/photo-1515934751635-c81c6bc9a2d8?auto=format&fit=crop&w=1800&q=85"
+      <Image
+        src="/images/wedding-bouquet.jpg"
         alt="Testimonials section background"
-        className="absolute inset-0 w-full h-full object-cover opacity-20 pointer-events-none mix-blend-multiply"
+        fill
+        sizes="100vw"
+        className="object-cover opacity-20 pointer-events-none mix-blend-multiply"
       />
       <div className="absolute top-0 inset-x-0 h-24 bg-gradient-to-b from-[#eceaf2] to-transparent pointer-events-none z-0" />
       <div className="absolute bottom-0 inset-x-0 h-24 bg-gradient-to-t from-[#eceaf2] to-transparent pointer-events-none z-0" />

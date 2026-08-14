@@ -87,6 +87,10 @@ export default function RootLayout({
       lang="id"
       className={`${plusJakartaSans.variable} h-full scroll-smooth`}
     >
+      <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
+      </head>
       <body className="min-h-full flex flex-col font-sans antialiased text-foreground bg-background">
         {children}
       </body>

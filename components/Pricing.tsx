@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 interface PricingProps {
   CONTACT_LINK: string;
@@ -10,10 +11,12 @@ export default function Pricing({ CONTACT_LINK }: PricingProps) {
   return (
     <section id="pricing" className="py-[70px] md:py-[104px] bg-[#f8f6f2] relative overflow-hidden">
       {/* Aesthetic distinct background photo overlay */}
-      <img
-        src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=85"
+      <Image
+        src="/images/garden-wedding.jpg"
         alt="Pricing section background"
-        className="absolute inset-0 w-full h-full object-cover opacity-15 pointer-events-none mix-blend-multiply"
+        fill
+        sizes="100vw"
+        className="object-cover opacity-15 pointer-events-none mix-blend-multiply"
       />
       <div className="absolute bottom-0 inset-x-0 h-16 bg-gradient-to-t from-[#eceaf2] to-transparent pointer-events-none z-0" />
 

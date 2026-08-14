@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Image from "next/image";
 import { Plus } from "lucide-react";
 
 export default function Faq() {
@@ -32,10 +33,12 @@ export default function Faq() {
   return (
     <section id="faq" className="py-[70px] md:py-[104px] bg-[#f8f6f2] relative overflow-hidden">
       {/* Aesthetic distinct background photo overlay */}
-      <img
-        src="https://images.unsplash.com/photo-1465495976277-4387d4b0b4c6?auto=format&fit=crop&w=1800&q=85"
+      <Image
+        src="/images/wedding-sunset.jpg"
         alt="FAQ section background"
-        className="absolute inset-0 w-full h-full object-cover opacity-12 pointer-events-none mix-blend-multiply"
+        fill
+        sizes="100vw"
+        className="object-cover opacity-12 pointer-events-none mix-blend-multiply"
       />
       <div className="absolute top-0 inset-x-0 h-16 bg-gradient-to-b from-[#eceaf2] to-transparent pointer-events-none z-0" />
 

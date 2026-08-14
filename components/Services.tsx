@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 export default function Services() {
   return (
@@ -27,10 +28,12 @@ export default function Services() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-[1.1fr_0.9fr_0.9fr] lg:grid-rows-[235px_235px] gap-[14px] mt-[42px]">
           {/* Tile A */}
           <article className="p-[22px] rounded-[16px] md:col-span-2 lg:col-span-1 lg:row-span-2 flex flex-col bg-[#10101a] text-white min-h-[220px] relative overflow-hidden group">
-            <img
-              src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+            <Image
+              src="/images/wedding-preparation.jpg"
               alt="Wedding background"
-              className="absolute inset-0 w-full h-full object-cover opacity-25 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none"
+              fill
+              sizes="(max-width: 768px) 100vw, 40vw"
+              className="object-cover opacity-25 group-hover:opacity-35 transition-opacity duration-500 pointer-events-none"
             />
             <div className="absolute inset-0 bg-gradient-to-t from-[#10101a] via-[#10101a]/80 to-transparent pointer-events-none" />
             
@@ -50,10 +53,12 @@ export default function Services() {
 
           {/* Tile B */}
           <article className="p-[22px] rounded-[16px] bg-[#e5ddff] text-[#10101a] relative overflow-hidden min-h-[195px] after:content-['COMING_SOON'] after:absolute after:right-[12px] after:top-[12px] after:px-[8px] after:py-[6px] after:rounded-[4px] after:bg-[#10101a] after:text-white after:font-mono after:text-[8px] after:font-bold after:tracking-[0.5px] group">
-            <img
-              src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=600&q=80"
+            <Image
+              src="/images/wedding-ceremony.jpg"
               alt="Invitation background"
-              className="absolute inset-0 w-full h-full object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
+              fill
+              sizes="(max-width: 768px) 100vw, 30vw"
+              className="object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
             />
             <div className="relative z-10">
               <span className="block mb-auto font-mono text-[10px] font-bold text-[#10101a]/80">02 / DIGITAL INVITATION</span>
@@ -65,10 +70,12 @@ export default function Services() {
 
           {/* Tile C */}
           <article className="p-[22px] rounded-[16px] bg-[#ffc6a4] text-[#10101a] relative overflow-hidden min-h-[195px] after:content-['COMING_SOON'] after:absolute after:right-[12px] after:top-[12px] after:px-[8px] after:py-[6px] after:rounded-[4px] after:bg-[#10101a] after:text-white after:font-mono after:text-[8px] after:font-bold after:tracking-[0.5px] group">
-            <img
-              src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?auto=format&fit=crop&w=600&q=80"
+            <Image
+              src="/images/wedding-rings.jpg"
               alt="Hang tags background"
-              className="absolute inset-0 w-full h-full object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
+              fill
+              sizes="(max-width: 768px) 100vw, 30vw"
+              className="object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
             />
             <div className="relative z-10">
               <span className="block mb-auto font-mono text-[10px] font-bold text-[#10101a]/80">03 / HANG TAGS</span>
@@ -79,10 +86,12 @@ export default function Services() {
 
           {/* Tile D */}
           <article className="p-[22px] rounded-[16px] bg-[#dedde6] text-[#10101a] relative overflow-hidden min-h-[195px] group">
-            <img
-              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=600&q=80"
+            <Image
+              src="/images/garden-wedding.jpg"
               alt="Live moments background"
-              className="absolute inset-0 w-full h-full object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
+              fill
+              sizes="(max-width: 768px) 100vw, 30vw"
+              className="object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
             />
             <div className="relative z-10">
               <span className="block mb-auto font-mono text-[10px] font-bold text-[#10101a]/80">04 / LIVE MOMENTS</span>
@@ -93,10 +102,12 @@ export default function Services() {
 
           {/* Tile E */}
           <article className="p-[22px] rounded-[16px] bg-[#ff5d6c] text-white relative overflow-hidden min-h-[195px] group">
-            <img
-              src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=600&q=80"
+            <Image
+              src="/images/wedding-detail.jpg"
               alt="Made with love background"
-              className="absolute inset-0 w-full h-full object-cover opacity-15 mix-blend-overlay group-hover:opacity-25 transition-opacity duration-500 pointer-events-none"
+              fill
+              sizes="(max-width: 768px) 100vw, 30vw"
+              className="object-cover opacity-15 mix-blend-overlay group-hover:opacity-25 transition-opacity duration-500 pointer-events-none"
             />
             <div className="relative z-10">
               <span className="block mb-auto font-mono text-[10px] font-bold text-white/90">WITH LOVE, ALWAYS.</span>

@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import Image from "next/image";
 
 interface HeroProps {
   handleScrollTo: (
@@ -17,10 +18,13 @@ export default function Hero({ handleScrollTo }: HeroProps) {
         className="relative min-h-[700px] pt-[130px] pb-[55px] overflow-hidden text-white bg-[#10101a] [background:radial-gradient(circle_at_12%_94%,#3b213b55_0_2px,transparent_3px),radial-gradient(circle_at_16%_90%,#ffb3a955_0_3px,transparent_4px),radial-gradient(circle_at_88%_12%,#e5ddff22_0_2px,transparent_3px),#10101a] before:content-[''] before:absolute before:w-[630px] before:h-[630px] before:-right-[180px] before:-top-[180px] before:border before:border-white/15 before:rounded-full before:box-content before:[box-shadow:0_0_0_70px_#ffffff05,0_0_0_140px_#ffffff03] after:content-['✿'] after:absolute after:left-[4%] after:bottom-[9%] after:z-0 after:color-[#ffb3a9] after:opacity-20 after:font-serif after:text-[150px] after:leading-none after:-rotate-12 after:pointer-events-none"
       >
         {/* Aesthetic distinct background photo overlay for Hero */}
-        <img
-          src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1800&q=90"
+        <Image
+          src="/images/wedding-ceremony.jpg"
           alt="Hero background overlay"
-          className="absolute inset-0 w-full h-full object-cover opacity-45 pointer-events-none brightness-90 contrast-110"
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover opacity-45 pointer-events-none brightness-90 contrast-110"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-[#10101a]/90 via-[#10101a]/75 to-[#10101a]/50 pointer-events-none" />
         <div className="w-[min(1180px,calc(100%-48px))] max-md:w-[min(100%-30px,1180px)] max-[1050px]:w-[min(100%-42px,900px)] mx-auto relative z-10 grid grid-cols-1 md:grid-cols-[1fr_0.95fr] gap-[24px] md:gap-[50px] items-center">
@@ -70,17 +74,21 @@ export default function Hero({ handleScrollTo }: HeroProps) {
               <small className="block mt-[3px] font-mono text-[9px] font-normal">MAGETAN · EAST JAVA</small>
             </div>
             <div className="w-[300px] max-md:w-[260px] h-[405px] max-md:h-[360px] absolute top-0 right-[46px] max-md:right-[17px] z-10 overflow-hidden rounded-[150px_150px_16px_16px] border border-white/30">
-              <img
-                src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=900&q=85"
+              <Image
+                src="/images/wedding-couple.jpg"
                 alt="Pasangan pengantin"
-                className="w-full h-full object-cover brightness-90 saturate-90"
+                fill
+                sizes="(max-width: 768px) 260px, 300px"
+                className="object-cover brightness-90 saturate-90"
               />
             </div>
             <div className="w-[150px] h-[190px] absolute bottom-0 left-[10px] max-md:left-0 z-10 overflow-hidden border-[8px] border-[#10101a] rounded-[75px_75px_10px_10px] shadow-[0_0_0_1px_#ffffff36]">
-              <img
-                src="https://images.unsplash.com/photo-1507504031003-b417219a0fde?auto=format&fit=crop&w=500&q=85"
+              <Image
+                src="/images/wedding-detail.jpg"
                 alt="Detail pernikahan"
-                className="w-full h-full object-cover"
+                fill
+                sizes="150px"
+                className="object-cover"
               />
             </div>
             <b className="absolute bottom-[15px] right-0 z-10 text-[#ffc6a4] font-serif text-[54px] font-bold leading-none">✦</b>
