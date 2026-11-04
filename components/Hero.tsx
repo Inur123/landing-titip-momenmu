@@ -22,7 +22,7 @@ export default function Hero({ handleScrollTo }: HeroProps) {
           src="/images/wedding-ceremony.jpg"
           alt="Hero background overlay"
           fill
-          priority
+          loading="eager"
           sizes="100vw"
           className="object-cover opacity-45 pointer-events-none brightness-90 contrast-110"
         />
@@ -31,13 +31,13 @@ export default function Hero({ handleScrollTo }: HeroProps) {
           {/* Copy section */}
           <div className="flex flex-col items-start">
             <span className="inline-flex items-center gap-[7px] px-[11px] py-[8px] border border-current rounded-full font-mono text-[10px] font-medium tracking-[0.6px] uppercase text-white">
-              <i className="w-[7px] h-[7px] rounded-full bg-current inline-block" /> A wedding storytelling studio
+              <i className="w-[7px] h-[7px] rounded-full bg-current inline-block" /> WCC &amp; Undangan Digital Magetan
             </span>
             <h1 className="max-w-[650px] my-[22px] font-serif font-extrabold text-[clamp(48px,6vw,84px)] leading-[0.91] tracking-[-3px] max-md:tracking-[-2.8px]">
-              Not your usual <em className="italic font-normal text-[#ffc6a4]">wedding story.</em>
+              Ceritamu hadir dalam <em className="italic font-normal text-[#ffc6a4]">momen dan undangan.</em>
             </h1>
             <p className="max-w-[430px] text-[#c3c1ce] text-[13px] leading-[1.75]">
-              Kami merangkai setiap detik tulus dan sinematik menjadi video vertikal, Reels, serta momen candid yang akan terasa hidup jauh setelah hari pernikahanmu selesai.
+              titip.moment menyediakan Wedding Content Creator dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.
             </p>
             <div className="flex gap-[10px] flex-wrap mt-[28px]">
               <a
@@ -45,7 +45,7 @@ export default function Hero({ handleScrollTo }: HeroProps) {
                 onClick={(e) => handleScrollTo(e, "pricing")}
                 className="inline-flex items-center justify-center gap-[12px] px-[19px] py-[14px] rounded-[10px] bg-[#d92c3f] hover:bg-[#c02133] text-white text-[11px] font-extrabold transition-all hover:-translate-y-[2px]"
               >
-                Temukan paketmu <b className="font-extrabold">→</b>
+                Lihat pilihan layanan <b className="font-extrabold">→</b>
               </a>
               <a
                 href="#portfolio"
@@ -103,16 +103,16 @@ export default function Hero({ handleScrollTo }: HeroProps) {
       <div className="overflow-hidden py-[15px] bg-[#d92c3f] text-white font-mono text-[11px] font-semibold tracking-[0.4px]" aria-label="titip.moment wedding studio">
         <div className="animate-marquee-track">
           <span className="flex-none whitespace-nowrap pr-[24px]">
-            ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;
+            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
           </span>
           <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
-            ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;
+            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
           </span>
           <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
-            ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;
+            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
           </span>
           <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
-            ✦ &nbsp; TITIP.MOMENT WEDDING CONTENT CREATOR &nbsp; ✦ &nbsp; CREATED FOR FEELINGS, NOT JUST FEEDS. &nbsp; ✦ &nbsp; MAGETAN WEDDING STUDIO &nbsp;
+            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
           </span>
         </div>
       </div>

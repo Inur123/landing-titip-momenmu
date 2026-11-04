@@ -56,7 +56,7 @@ export default function Header({ activeSection, handleScrollTo, CONTACT_LINK }: 
               width={140} 
               height={40} 
               className="object-contain h-7 md:h-8 w-auto"
-              priority
+              loading="eager"
             />
           </button>
 
@@ -95,7 +95,7 @@ export default function Header({ activeSection, handleScrollTo, CONTACT_LINK }: 
               rel="noopener noreferrer"
               className="hidden md:inline-flex items-center justify-center gap-2 px-4 py-2.5 lg:px-5 lg:py-3.5 rounded-xl bg-[#d92c3f] hover:bg-[#c02133] text-white text-[11px] lg:text-[13px] font-extrabold transition-all hover:-translate-y-0.5 shadow-md"
             >
-              Mulai Ceritamu
+              Konsultasi Layanan
             </a>
 
             <button 
@@ -172,7 +172,7 @@ export default function Header({ activeSection, handleScrollTo, CONTACT_LINK }: 
             rel="noopener noreferrer"
             className="w-full inline-flex items-center justify-center py-3.5 rounded-xl bg-[#d92c3f] hover:bg-[#c02133] text-white font-extrabold text-sm transition-colors shadow-md"
           >
-            Mulai Ceritamu
+            Konsultasi Layanan
           </a>
         </div>
       </div>

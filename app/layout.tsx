@@ -7,45 +7,45 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
 });
 
+const title = "WCC & Undangan Digital Magetan | titip.moment";
+const description =
+  "Wedding Content Creator (WCC) dan Undangan Digital di Magetan. Paket WCC mulai 150K dan konsultasi undangan online langsung via WhatsApp.";
+
 export const metadata: Metadata = {
-  title: "titip.moment | Wedding Content Creator Magetan — Video Pernikahan Estetik",
-  description:
-    "Jasa Wedding Content Creator (WCC) profesional di Magetan, Jawa Timur. Paket mulai 150K — video recap, prepare, akad, adat, trend & decor untuk pernikahanmu. Hasil estetik via iPhone 11 Pro.",
+  metadataBase: new URL("https://titipmoment.id"),
+  title,
+  description,
+  applicationName: "titip.moment",
   keywords: [
-    "wedding content creator",
-    "wedding content creator magetan",
-    "wcc magetan",
-    "jasa video pernikahan magetan",
-    "video wedding estetik",
-    "content creator pernikahan jawa timur",
+    "WCC Magetan",
+    "Wedding Content Creator Magetan",
+    "Undangan Digital Magetan",
+    "Undangan Online Magetan",
+    "Content Creator Pernikahan Magetan",
+    "Video Pernikahan Magetan",
     "titip moment",
-    "video reels wedding",
-    "jasa wcc murah magetan",
-    "video pernikahan iphone",
-    "wedding videographer magetan",
   ],
-  icons: {
-    icon: "/titip-momen-logo.png",
-  },
-  authors: [{ name: "titip.moment" }],
+  authors: [{ name: "titip.moment", url: "https://titipmoment.id" }],
   creator: "titip.moment",
   publisher: "titip.moment",
-  metadataBase: new URL("https://landing-titip-momenmu.vercel.app/"),
   alternates: {
     canonical: "/",
   },
+  icons: {
+    icon: "/titip-momen-logo.png",
+    apple: "/titip-momen-logo.png",
+  },
   openGraph: {
-    title: "titip.moment | Wedding Content Creator Magetan",
-    description:
-      "Abadikan momen pernikahanmu secara estetik bersama titip.moment — Wedding Content Creator di Magetan, Jawa Timur. Paket mulai 150K.",
-    url: "https://landing-titip-momenmu.vercel.app/",
+    title,
+    description,
+    url: "/",
     siteName: "titip.moment",
     images: [
       {
         url: "/og-banner.jpg",
         width: 1200,
         height: 630,
-        alt: "titip.moment — Wedding Content Creator Magetan, Jawa Timur",
+        alt: "titip.moment, Wedding Content Creator dan Undangan Digital Magetan",
       },
     ],
     locale: "id_ID",
@@ -53,9 +53,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "titip.moment | Wedding Content Creator Magetan",
-    description:
-      "Jasa Wedding Content Creator profesional di Magetan. Video recap, prepare, akad & trend estetik untuk pernikahanmu. Paket mulai 150K.",
+    title,
+    description,
     images: ["/og-banner.jpg"],
   },
   robots: {
@@ -72,8 +71,6 @@ export const metadata: Metadata = {
   other: {
     "geo.region": "ID-JI",
     "geo.placename": "Magetan",
-    "geo.position": "-7.6389;111.3297",
-    "ICBM": "-7.6389, 111.3297",
   },
 };
 
@@ -85,12 +82,9 @@ export default function RootLayout({
   return (
     <html
       lang="id"
+      data-scroll-behavior="smooth"
       className={`${plusJakartaSans.variable} h-full scroll-smooth`}
     >
-      <head>
-        <link rel="preconnect" href="https://fonts.googleapis.com" />
-        <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
-      </head>
       <body className="min-h-full flex flex-col font-sans antialiased text-foreground bg-background">
         {children}
       </body>

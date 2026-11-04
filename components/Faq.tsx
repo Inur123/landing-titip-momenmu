@@ -14,15 +14,19 @@ export default function Faq() {
     },
     {
       q: "Berapa lama proses hasil video WCC selesai?",
-      a: "Seluruh hasil video vertikal dan Reels yang sudah di-edit estetik akan selesai dalam 1–2 hari kerja, plus semua berkas foto/video asli (raw footage) dikirimkan via Google Drive."
+      a: "Seluruh hasil video vertikal dan Reels yang sudah diedit akan selesai dalam 1–2 hari kerja. Semua berkas foto dan video asli dikirimkan melalui Google Drive."
     },
     {
       q: "Apa saja paket Wedding Content Creator yang tersedia?",
-      a: "Tersedia 3 paket: Paket 1 (150K) — 1 video recap, 2 konten, 3 jam standby + Google Drive. Paket 2 (250K) — 1 video prepare, 1 recap, 1 adat, 2 trend, 1 decor, 4 jam standby + Google Drive. Paket 3 (350K) — 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 video trend, 7 jam standby + all Google Drive. Semua paket menggunakan iPhone 11 Pro."
+      a: "Tersedia tiga paket WCC. Paket 1 seharga 150K mencakup 1 video recap, 2 konten, 3 jam standby, dan Google Drive. Paket 2 seharga 250K mencakup 1 video prepare, 1 recap, 1 adat, 2 video trend, 1 decor, 4 jam standby, dan Google Drive. Paket 3 seharga 350K mencakup 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 video trend, 7 jam standby, dan seluruh hasil melalui Google Drive."
+    },
+    {
+      q: "Apa saja yang tersedia di Undangan Digital titip.moment?",
+      a: "Undangan Digital mencakup nama tamu tanpa batas, RSVP, Google Maps, galeri foto, dan musik. Hubungi kami melalui WhatsApp untuk konsultasi desain dan detail pemesanan."
     },
     {
       q: "Apakah layanan WCC tersedia di luar area Magetan?",
-      a: "Tentu tersedia! Untuk acara di luar area Magetan (seperti Madiun, Ngawi, Ponorogo, dll), akan dikenakan tambahan biaya ongkir yang didiskusikan terlebih dahulu."
+      a: "Tersedia. Untuk acara di luar Magetan seperti Madiun, Ngawi, atau Ponorogo, penyesuaian biaya transportasi akan dibicarakan terlebih dahulu."
     }
   ];
 
@@ -51,7 +55,7 @@ export default function Faq() {
             Questions, answered.
           </h2>
           <p className="text-[#4e4c5b] text-[13px] font-medium max-w-[480px] mx-auto leading-relaxed">
-            Hal-hal kecil yang mungkin ingin kamu tanyakan sebelum memulai cerita bersama kami.
+            Jawaban seputar paket WCC dan pemesanan Undangan Digital titip.moment.
           </p>
         </div>
 

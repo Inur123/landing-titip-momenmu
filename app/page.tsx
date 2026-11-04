@@ -1,72 +1,140 @@
 import HomeClient from "../components/HomeClient";
 
-export default function Home() {
-  const jsonLd = {
-    "@context": "https://schema.org",
-    "@type": "LocalBusiness",
-    name: "titip.moment",
-    image: "https://landing-titip-momenmu.vercel.app/og-banner.jpg",
-    telephone: "+6285706637146",
-    url: "https://landing-titip-momenmu.vercel.app/",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Magetan",
-      addressRegion: "Jawa Timur",
-      addressCountry: "ID",
-    },
-    description:
-      "Jasa Wedding Content Creator (WCC) profesional di Magetan, Jawa Timur. Video recap, prepare, akad, adat, trend & decor untuk pernikahanmu. Paket mulai 150K.",
-    priceRange: "Rp150.000 - Rp350.000",
-    areaServed: {
-      "@type": "GeoCircle",
-      geoMidpoint: {
-        "@type": "GeoCoordinates",
-        latitude: -7.6389,
-        longitude: 111.3297,
-      },
-      geoRadius: "50000",
-    },
-    sameAs: [
-      "https://www.instagram.com/titip.moment_mu/",
-      "https://linktr.ee/DYFlie",
-    ],
-  };
+const SITE_URL = "https://titipmoment.id";
 
-  const faqJsonLd = {
+const faqItems = [
+  {
+    question: "Bagaimana cara memesan layanan WCC titip.moment?",
+    answer:
+      "Hubungi kami melalui WhatsApp, ceritakan tanggal dan konsep acara pernikahanmu, lalu kami akan mengonfirmasi ketersediaan jadwal tim WCC.",
+  },
+  {
+    question: "Berapa lama proses hasil video WCC selesai?",
+    answer:
+      "Seluruh hasil video vertikal dan Reels yang sudah diedit akan selesai dalam 1–2 hari kerja. Semua berkas foto dan video asli dikirimkan melalui Google Drive.",
+  },
+  {
+    question: "Apa saja paket Wedding Content Creator yang tersedia?",
+    answer:
+      "Tersedia tiga paket WCC. Paket 1 seharga 150K mencakup 1 video recap, 2 konten, 3 jam standby, dan Google Drive. Paket 2 seharga 250K mencakup 1 video prepare, 1 recap, 1 adat, 2 video trend, 1 decor, 4 jam standby, dan Google Drive. Paket 3 seharga 350K mencakup 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 video trend, 7 jam standby, dan seluruh hasil melalui Google Drive.",
+  },
+  {
+    question: "Apa saja yang tersedia di Undangan Digital titip.moment?",
+    answer:
+      "Undangan Digital mencakup nama tamu tanpa batas, RSVP, Google Maps, galeri foto, dan musik. Hubungi kami melalui WhatsApp untuk konsultasi desain dan detail pemesanan.",
+  },
+  {
+    question: "Apakah layanan WCC tersedia di luar area Magetan?",
+    answer:
+      "Tersedia. Untuk acara di luar Magetan seperti Madiun, Ngawi, atau Ponorogo, penyesuaian biaya transportasi akan dibicarakan terlebih dahulu.",
+  },
+];
+
+export default function Home() {
+  const structuredData = {
     "@context": "https://schema.org",
-    "@type": "FAQPage",
-    mainEntity: [
+    "@graph": [
       {
-        "@type": "Question",
-        name: "Bagaimana cara memesan layanan WCC titip.moment?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Hubungi kami melalui WhatsApp, ceritakan tanggal dan konsep acara pernikahanmu, lalu kami akan mengonfirmasi ketersediaan jadwal tim WCC.",
+        "@type": ["LocalBusiness", "ProfessionalService"],
+        "@id": `${SITE_URL}/#business`,
+        name: "titip.moment",
+        url: `${SITE_URL}/`,
+        image: `${SITE_URL}/og-banner.jpg`,
+        logo: `${SITE_URL}/titip-momen-logo.png`,
+        telephone: "+6285706637146",
+        email: "kontak@titipmoment.id",
+        description:
+          "Wedding Content Creator dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.",
+        address: {
+          "@type": "PostalAddress",
+          addressLocality: "Magetan",
+          addressRegion: "Jawa Timur",
+          addressCountry: "ID",
+        },
+        areaServed: [
+          {
+            "@type": "City",
+            name: "Magetan",
+          },
+          {
+            "@type": "AdministrativeArea",
+            name: "Jawa Timur",
+          },
+        ],
+        sameAs: [
+          "https://www.instagram.com/titip.moment_mu/",
+          "https://linktr.ee/DYFlie",
+        ],
+        hasOfferCatalog: {
+          "@type": "OfferCatalog",
+          name: "Layanan titip.moment",
+          itemListElement: [
+            {
+              "@type": "Offer",
+              name: "Paket WCC 1",
+              price: "150000",
+              priceCurrency: "IDR",
+              url: `${SITE_URL}/#pricing`,
+              itemOffered: {
+                "@type": "Service",
+                name: "Wedding Content Creator Paket 1",
+              },
+            },
+            {
+              "@type": "Offer",
+              name: "Paket WCC 2",
+              price: "250000",
+              priceCurrency: "IDR",
+              url: `${SITE_URL}/#pricing`,
+              itemOffered: {
+                "@type": "Service",
+                name: "Wedding Content Creator Paket 2",
+              },
+            },
+            {
+              "@type": "Offer",
+              name: "Paket WCC 3",
+              price: "350000",
+              priceCurrency: "IDR",
+              url: `${SITE_URL}/#pricing`,
+              itemOffered: {
+                "@type": "Service",
+                name: "Wedding Content Creator Paket 3",
+              },
+            },
+            {
+              "@type": "Offer",
+              name: "Konsultasi Undangan Digital",
+              url: `${SITE_URL}/#pricing`,
+              itemOffered: {
+                "@type": "Service",
+                name: "Undangan Digital",
+              },
+            },
+          ],
         },
       },
       {
-        "@type": "Question",
-        name: "Berapa lama proses hasil video WCC selesai?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Seluruh hasil video vertikal dan Reels yang sudah di-edit estetik akan selesai dalam 1–2 hari kerja, plus semua berkas foto/video asli (raw footage) dikirimkan via Google Drive.",
+        "@type": "WebSite",
+        "@id": `${SITE_URL}/#website`,
+        url: `${SITE_URL}/`,
+        name: "titip.moment",
+        inLanguage: "id-ID",
+        publisher: {
+          "@id": `${SITE_URL}/#business`,
         },
       },
       {
-        "@type": "Question",
-        name: "Apa saja paket Wedding Content Creator yang tersedia?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Tersedia 3 paket: Paket 1 (150K) — 1 video recap, 2 konten, 3 jam standby; Paket 2 (250K) — 1 video prepare, 1 recap, 1 adat, 2 trend, 1 decor, 4 jam standby; Paket 3 (350K) — 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 trend, 7 jam standby. Semua paket termasuk Google Drive.",
-        },
-      },
-      {
-        "@type": "Question",
-        name: "Apakah layanan WCC tersedia di luar area Magetan?",
-        acceptedAnswer: {
-          "@type": "Answer",
-          text: "Tentu tersedia! Untuk acara di luar area Magetan (seperti Madiun, Ngawi, Ponorogo, dll), akan dikenakan tambahan biaya ongkir yang didiskusikan terlebih dahulu.",
-        },
+        "@type": "FAQPage",
+        "@id": `${SITE_URL}/#faq`,
+        mainEntity: faqItems.map((item) => ({
+          "@type": "Question",
+          name: item.question,
+          acceptedAnswer: {
+            "@type": "Answer",
+            text: item.answer,
+          },
+        })),
       },
     ],
   };
@@ -75,11 +143,7 @@ export default function Home() {
     <div className="flex flex-col min-h-screen bg-[#f8f6f2] text-[#1d1c29]">
       <script
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(faqJsonLd) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(structuredData) }}
       />
       <HomeClient />
     </div>

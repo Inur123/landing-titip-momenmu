@@ -2,16 +2,20 @@ This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-
 
 ## Getting Started
 
-First, run the development server:
+This project targets Node.js 26.13.0 LTS and uses Bun 1.3.14 to keep dependencies reproducible.
+
+Install the pinned Node.js version when using `nvm`, then install dependencies:
+
+```bash
+nvm install
+nvm use
+bun install --frozen-lockfile
+```
+
+Start the development server with Node.js:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.

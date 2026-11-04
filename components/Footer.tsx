@@ -42,7 +42,7 @@ export default function Footer({ handleScrollTo }: FooterProps) {
             />
           </button>
           <p className="max-w-[270px] text-[11px] leading-[1.7] mt-2 text-[#b8b6c2]">
-            Studio kreatif untuk kisah cinta yang ingin dikenang dengan cara lebih personal, lebih berani, dan lebih terasa.
+            Wedding Content Creator dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.
           </p>
         </div>
 
@@ -78,8 +78,8 @@ export default function Footer({ handleScrollTo }: FooterProps) {
           <ul className="p-0 m-0 list-none">
             <li className="my-[9px] text-[11px]">Magetan, Jawa Timur</li>
             <li className="my-[9px] text-[11px]">
-              <a href="mailto:hello@titipmoment.com" className="hover:text-[#ff5d6c] transition-colors">
-                hello@titipmoment.com
+              <a href="mailto:kontak@titipmoment.id" className="hover:text-[#ff5d6c] transition-colors">
+                kontak@titipmoment.id
               </a>
             </li>
             <li className="my-[9px] text-[11px]">

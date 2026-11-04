@@ -16,7 +16,21 @@ export default function HomeClient() {
   const [activeSection, setActiveSection] = useState("home");
   const [showScrollTop, setShowScrollTop] = useState(false);
   
-  const CONTACT_LINK = "https://wa.me/6285706637146?text=" + encodeURIComponent("Halo titip.moment, saya ingin pesan layanan Wedding Content Creator.");
+  const GENERAL_CONTACT_LINK =
+    "https://wa.me/6285706637146?text=" +
+    encodeURIComponent(
+      "Halo titip.moment, saya ingin konsultasi layanan WCC atau Undangan Digital.",
+    );
+  const WCC_CONTACT_LINK =
+    "https://wa.me/6285706637146?text=" +
+    encodeURIComponent(
+      "Halo titip.moment, saya ingin pesan layanan Wedding Content Creator.",
+    );
+  const INVITATION_CONTACT_LINK =
+    "https://wa.me/6285706637146?text=" +
+    encodeURIComponent(
+      "Halo titip.moment, saya ingin konsultasi Undangan Digital Premium.",
+    );
 
   useEffect(() => {
     const handleScroll = () => {
@@ -81,7 +95,7 @@ export default function HomeClient() {
       <Header
         activeSection={activeSection}
         handleScrollTo={handleScrollTo}
-        CONTACT_LINK={CONTACT_LINK}
+        CONTACT_LINK={GENERAL_CONTACT_LINK}
       />
 
       <main className="flex-grow">
@@ -91,7 +105,10 @@ export default function HomeClient() {
 
         <Portfolio />
 
-        <Pricing CONTACT_LINK={CONTACT_LINK} />
+        <Pricing
+          WCC_CONTACT_LINK={WCC_CONTACT_LINK}
+          INVITATION_CONTACT_LINK={INVITATION_CONTACT_LINK}
+        />
 
         <Testimonials />
 

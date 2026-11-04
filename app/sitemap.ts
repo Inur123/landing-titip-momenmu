@@ -3,8 +3,8 @@ import type { MetadataRoute } from "next";
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
     {
-      url: "https://landing-titip-momenmu.vercel.app",
-      lastModified: new Date(),
+      url: "https://titipmoment.id/",
+      lastModified: new Date("2026-11-04"),
       changeFrequency: "weekly",
       priority: 1,
     },
