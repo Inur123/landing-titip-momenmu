@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     siteName: "titip.moment",
     images: [
       {
-        url: "/og-banner-v2.jpg",
+        url: "/logo-titip.png",
         width: 1200,
         height: 630,
         alt: "titip.moment, Wedding Content Creator dan Undangan Digital Magetan",
@@ -55,7 +55,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title,
     description,
-    images: ["/og-banner-v2.jpg"],
+    images: ["/logo-titip.png"],
   },
   robots: {
     index: true,
