@@ -39,7 +39,7 @@ export default function Home() {
         "@id": `${SITE_URL}/#business`,
         name: "titip.moment",
         url: `${SITE_URL}/`,
-        image: `${SITE_URL}/og-banner.jpg`,
+        image: `${SITE_URL}/og-banner-v2.jpg`,
         logo: `${SITE_URL}/titip-momen-logo.png`,
         telephone: "+6285706637146",
         email: "kontak@titipmoment.id",
