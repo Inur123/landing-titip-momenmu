@@ -2,6 +2,7 @@
 
 import React from "react";
 import Image from "next/image";
+import { Camera, Heart, Mail, Tag } from "lucide-react";
 
 const comingSoonClass =
   "after:content-['COMING_SOON'] after:absolute after:right-[12px] after:top-[12px] after:px-[8px] after:py-[6px] after:rounded-[4px] after:bg-[#10101a] after:text-white after:font-mono after:text-[8px] after:font-bold after:tracking-[0.5px]";
@@ -17,11 +18,11 @@ export default function Services() {
           </span>
           <div>
             <h2 className="max-w-[760px] m-0 font-serif font-extrabold text-[clamp(35px,4.3vw,58px)] leading-[1.04] tracking-[-2.6px]">
-              Ceritakan hari bahagiamu lewat <em className="italic text-[#b82e3c]">WCC dan undangan digital.</em>
+              Ceritakan hari bahagiamu lewat <em className="italic text-[#b82e3c]">WCC, photobooth, dan undangan digital.</em>
             </h2>
           </div>
           <p className="md:col-start-2 max-w-[540px] mt-[3px] mb-0 text-[#4e4c5b] text-[13px] leading-[1.75]">
-            Saat ini kami menerima pemesanan Wedding Content Creator dan Undangan Digital untuk pasangan di Magetan dan sekitarnya. Hang Tags serta Live Moments masih dalam tahap persiapan.
+            Saat ini kami menerima pemesanan Wedding Content Creator, Photobooth Digital (QR Camera &amp; Galeri Live), serta Undangan Digital untuk pasangan di Magetan dan sekitarnya. Hang Tags masih dalam tahap persiapan.
           </p>
         </div>
 
@@ -64,7 +65,7 @@ export default function Services() {
             />
             <div className="relative z-10">
               <span className="block font-mono text-[10px] font-bold text-[#10101a]/80">02 / DIGITAL INVITATION</span>
-              <span className="block mt-[12px] text-[34px] leading-none" aria-hidden="true">✉</span>
+              <Mail className="mt-[12px] w-[28px] h-[28px] text-[#10101a]" strokeWidth={2.2} aria-hidden="true" />
               <h3 className="my-[10px] text-[15px] font-extrabold text-[#10101a] tracking-[-0.6px]">
                 Undangan Digital yang personal.
               </h3>
@@ -80,7 +81,40 @@ export default function Services() {
             </div>
           </article>
 
-          <article className={`p-[22px] rounded-[16px] bg-[#ffc6a4] text-[#10101a] relative overflow-hidden min-h-[195px] group ${comingSoonClass}`}>
+          <article className="p-[22px] rounded-[16px] bg-[#ffc6a4] text-[#10101a] relative overflow-hidden min-h-[195px] group">
+            <Image
+              src="/images/garden-wedding.jpg"
+              alt="Ilustrasi Photobooth Digital QR"
+              fill
+              sizes="(max-width: 768px) 100vw, 30vw"
+              className="object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
+            />
+            <div className="relative z-10">
+              <div className="flex items-center justify-between gap-2">
+                <span className="block font-mono text-[10px] font-bold text-[#10101a]/80">03 / PHOTOBOOTH DIGITAL</span>
+                <span className="px-[7px] py-[3px] rounded-[4px] bg-[#b82e3c] text-white font-mono text-[8px] font-bold tracking-[0.5px]">
+                  QR LIVE
+                </span>
+              </div>
+              <Camera className="mt-[12px] w-[28px] h-[28px] text-[#10101a]" strokeWidth={2.2} aria-hidden="true" />
+              <h3 className="my-[10px] text-[15px] font-extrabold text-[#10101a] tracking-[-0.6px]">
+                Photobox di HP tamu &amp; galeri live.
+              </h3>
+              <p className="m-0 text-[#2a2836] text-[10px] font-semibold leading-[1.6]">
+                Scan QR tanpa aplikasi, bingkai photostrip, video ucapan, voice note &amp; galeri real-time.
+              </p>
+              <a
+                href="https://photobooth.titipmoment.id/"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-[44px] items-center mt-1 text-[10px] font-extrabold text-[#b82e3c] hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#b82e3c]"
+              >
+                Buka Web Photobooth ↗
+              </a>
+            </div>
+          </article>
+
+          <article className={`p-[22px] rounded-[16px] bg-[#dedde6] text-[#10101a] relative overflow-hidden min-h-[195px] group ${comingSoonClass}`}>
             <Image
               src="/images/wedding-rings.jpg"
               alt="Ilustrasi Hang Tags"
@@ -89,23 +123,9 @@ export default function Services() {
               className="object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
             />
             <div className="relative z-10">
-              <span className="block font-mono text-[10px] font-bold text-[#10101a]/80">03 / HANG TAGS</span>
-              <h3 className="my-[18px] text-[15px] font-extrabold text-[#10101a] tracking-[-0.6px]">Detail kecil untuk melengkapi hari spesial.</h3>
-              <p className="m-0 text-[#2a2836] text-[10px] font-semibold leading-[1.6]">Layanan ini masih dalam tahap persiapan.</p>
-            </div>
-          </article>
-
-          <article className={`p-[22px] rounded-[16px] bg-[#dedde6] text-[#10101a] relative overflow-hidden min-h-[195px] group ${comingSoonClass}`}>
-            <Image
-              src="/images/garden-wedding.jpg"
-              alt="Ilustrasi Live Moments"
-              fill
-              sizes="(max-width: 768px) 100vw, 30vw"
-              className="object-cover opacity-[0.08] mix-blend-multiply group-hover:opacity-15 transition-opacity duration-500 pointer-events-none"
-            />
-            <div className="relative z-10">
-              <span className="block font-mono text-[10px] font-bold text-[#10101a]/80">04 / LIVE MOMENTS</span>
-              <h3 className="my-[18px] text-[15px] font-extrabold text-[#10101a] tracking-[-0.6px]">Bagikan suasana kepada orang tersayang.</h3>
+              <span className="block font-mono text-[10px] font-bold text-[#10101a]/80">04 / HANG TAGS</span>
+              <Tag className="mt-[12px] w-[28px] h-[28px] text-[#10101a]" strokeWidth={2.2} aria-hidden="true" />
+              <h3 className="my-[10px] text-[15px] font-extrabold text-[#10101a] tracking-[-0.6px]">Detail kecil untuk melengkapi hari spesial.</h3>
               <p className="m-0 text-[#2a2836] text-[10px] font-semibold leading-[1.6]">Layanan ini masih dalam tahap persiapan.</p>
             </div>
           </article>
@@ -120,7 +140,7 @@ export default function Services() {
             />
             <div className="relative z-10">
               <span className="block font-mono text-[10px] font-bold text-white/90">WITH LOVE, ALWAYS.</span>
-              <span className="block mt-[16px] text-[40px] leading-none" aria-hidden="true">♥</span>
+              <Heart className="mt-[14px] w-[32px] h-[32px] text-white fill-white" aria-hidden="true" />
               <h3 className="my-[12px] text-[15px] font-extrabold tracking-[-0.6px]">Made with feelings.</h3>
               <p className="m-0 text-white/95 text-[10px] font-semibold leading-[1.6]">Bukan sekadar cantik di layar.</p>
             </div>

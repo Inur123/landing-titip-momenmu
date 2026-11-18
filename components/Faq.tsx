@@ -21,6 +21,10 @@ export default function Faq() {
       a: "Tersedia tiga paket WCC. Paket 1 seharga 150K mencakup 1 video recap, 2 konten, 3 jam standby, dan Google Drive. Paket 2 seharga 250K mencakup 1 video prepare, 1 recap, 1 adat, 2 video trend, 1 decor, 4 jam standby, dan Google Drive. Paket 3 seharga 350K mencakup 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 video trend, 7 jam standby, dan seluruh hasil melalui Google Drive."
     },
     {
+      q: "Apa itu layanan Photobooth Digital titip.moment?",
+      a: "Photobooth Digital adalah layanan photobox berbasis QR dan galeri live real-time tanpa sewa mesin fisik dan tanpa instal aplikasi. Tamu cukup scan QR dari HP untuk berfoto photostrip berbingkai, merekam video ucapan, voice note, dan doa. Informasi detail fitur, pilihan paket, dan harga terbaru dapat dilihat langsung di photobooth.titipmoment.id."
+    },
+    {
       q: "Apa saja yang tersedia di Undangan Digital titip.moment?",
       a: "Undangan Digital mencakup nama tamu tanpa batas, RSVP, Google Maps, galeri foto, dan musik. Hubungi kami melalui WhatsApp untuk konsultasi desain dan detail pemesanan."
     },
@@ -55,7 +59,7 @@ export default function Faq() {
             Questions, answered.
           </h2>
           <p className="text-[#4e4c5b] text-[13px] font-medium max-w-[480px] mx-auto leading-relaxed">
-            Jawaban seputar paket WCC dan pemesanan Undangan Digital titip.moment.
+            Jawaban seputar paket WCC, Photobooth Digital, dan pemesanan Undangan Digital titip.moment.
           </p>
         </div>
 

@@ -1,6 +1,7 @@
 import HomeClient from "../components/HomeClient";
 
 const SITE_URL = "https://titipmoment.id";
+const PHOTOBOOTH_URL = "https://photobooth.titipmoment.id/";
 
 const faqItems = [
   {
@@ -17,6 +18,11 @@ const faqItems = [
     question: "Apa saja paket Wedding Content Creator yang tersedia?",
     answer:
       "Tersedia tiga paket WCC. Paket 1 seharga 150K mencakup 1 video recap, 2 konten, 3 jam standby, dan Google Drive. Paket 2 seharga 250K mencakup 1 video prepare, 1 recap, 1 adat, 2 video trend, 1 decor, 4 jam standby, dan Google Drive. Paket 3 seharga 350K mencakup 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 video trend, 7 jam standby, dan seluruh hasil melalui Google Drive.",
+  },
+  {
+    question: "Apa itu layanan Photobooth Digital titip.moment?",
+    answer:
+      "Photobooth Digital adalah layanan photobox berbasis QR dan galeri live real-time tanpa sewa mesin fisik dan tanpa instal aplikasi. Tamu cukup scan QR dari HP untuk berfoto photostrip berbingkai, merekam video ucapan, voice note, dan doa. Informasi detail fitur, pilihan paket, dan harga terbaru dapat dilihat langsung di https://photobooth.titipmoment.id/.",
   },
   {
     question: "Apa saja yang tersedia di Undangan Digital titip.moment?",
@@ -39,12 +45,21 @@ export default function Home() {
         "@id": `${SITE_URL}/#business`,
         name: "titip.moment",
         url: `${SITE_URL}/`,
-        image: `${SITE_URL}/logo-og-v2.png`,
-        logo: `${SITE_URL}/titip-momen-logo.png`,
+        image: [
+          `${SITE_URL}/icon-512.png`,
+          `${SITE_URL}/og-logo-square.png`,
+          `${SITE_URL}/logo-og-v2.png`,
+        ],
+        logo: {
+          "@type": "ImageObject",
+          url: `${SITE_URL}/icon-512.png`,
+          width: 512,
+          height: 512,
+        },
         telephone: "+6285706637146",
         email: "kontak@titipmoment.id",
         description:
-          "Wedding Content Creator dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.",
+          "Wedding Content Creator, Photobooth Digital QR, dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.",
         address: {
           "@type": "PostalAddress",
           addressLocality: "Magetan",
@@ -64,6 +79,7 @@ export default function Home() {
         sameAs: [
           "https://www.instagram.com/titip.moment_mu/",
           "https://linktr.ee/DYFlie",
+          PHOTOBOOTH_URL,
         ],
         hasOfferCatalog: {
           "@type": "OfferCatalog",
@@ -100,6 +116,15 @@ export default function Home() {
               itemOffered: {
                 "@type": "Service",
                 name: "Wedding Content Creator Paket 3",
+              },
+            },
+            {
+              "@type": "Offer",
+              name: "Photobooth Digital & Galeri Live",
+              url: PHOTOBOOTH_URL,
+              itemOffered: {
+                "@type": "Service",
+                name: "Photobooth Digital QR & Buku Tamu Live",
               },
             },
             {

@@ -42,7 +42,7 @@ export default function Footer({ handleScrollTo }: FooterProps) {
             />
           </button>
           <p className="max-w-[270px] text-[11px] leading-[1.7] mt-2 text-[#b8b6c2]">
-            Wedding Content Creator dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.
+            Wedding Content Creator, Photobooth Digital QR, dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.
           </p>
         </div>
 
@@ -55,6 +55,11 @@ export default function Footer({ handleScrollTo }: FooterProps) {
             <li className="my-[9px] text-[11px]">
               <a href="#services" onClick={(e) => handleScrollTo(e, "services")} className="hover:text-[#ff5d6c] transition-colors">
                 Layanan
+              </a>
+            </li>
+            <li className="my-[9px] text-[11px]">
+              <a href="https://photobooth.titipmoment.id/" target="_blank" rel="noopener noreferrer" className="hover:text-[#ff5d6c] transition-colors">
+                Photobooth Digital ↗
               </a>
             </li>
             <li className="my-[9px] text-[11px]">

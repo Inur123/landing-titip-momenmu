@@ -7,18 +7,22 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
 });
 
-const title = "WCC & Undangan Digital Magetan | titip.moment";
+const title = "WCC, Photobooth & Undangan Digital Magetan | titip.moment";
 const description =
-  "Wedding Content Creator (WCC) dan Undangan Digital di Magetan. Paket WCC mulai 150K dan konsultasi undangan online langsung via WhatsApp.";
+  "Wedding Content Creator (WCC), Photobooth Digital QR, dan Undangan Digital di Magetan. Paket WCC mulai 150K, Photobooth Digital real-time, serta konsultasi undangan online langsung via WhatsApp.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://titipmoment.id"),
   title,
   description,
   applicationName: "titip.moment",
+  manifest: "/site.webmanifest",
   keywords: [
     "WCC Magetan",
     "Wedding Content Creator Magetan",
+    "Photobooth Digital Magetan",
+    "Photobooth Pernikahan QR",
+    "Photobox Digital HP",
     "Undangan Digital Magetan",
     "Undangan Online Magetan",
     "Content Creator Pernikahan Magetan",
@@ -32,8 +36,17 @@ export const metadata: Metadata = {
     canonical: "/",
   },
   icons: {
-    icon: "/titip-momen-logo.png",
-    apple: "/titip-momen-logo.png",
+    icon: [
+      { url: "/favicon.ico", sizes: "16x16 32x32 48x48 64x64", type: "image/x-icon" },
+      { url: "/favicon-48x48.png", sizes: "48x48", type: "image/png" },
+      { url: "/favicon-96x96.png", sizes: "96x96", type: "image/png" },
+      { url: "/icon-192.png", sizes: "192x192", type: "image/png" },
+      { url: "/icon-512.png", sizes: "512x512", type: "image/png" },
+    ],
+    shortcut: ["/favicon.ico"],
+    apple: [
+      { url: "/apple-touch-icon.png", sizes: "180x180", type: "image/png" },
+    ],
   },
   openGraph: {
     title,
@@ -45,7 +58,13 @@ export const metadata: Metadata = {
         url: "/logo-og-v2.png",
         width: 1731,
         height: 909,
-        alt: "titip.moment, Wedding Content Creator dan Undangan Digital Magetan",
+        alt: "titip.moment, Wedding Content Creator, Photobooth & Undangan Digital Magetan",
+      },
+      {
+        url: "/og-logo-square.png",
+        width: 600,
+        height: 600,
+        alt: "Logo titip.moment",
       },
     ],
     locale: "id_ID",
@@ -83,9 +102,13 @@ export default function RootLayout({
     <html
       lang="id"
       data-scroll-behavior="smooth"
+      suppressHydrationWarning
       className={`${plusJakartaSans.variable} h-full scroll-smooth`}
     >
-      <body className="min-h-full flex flex-col font-sans antialiased text-foreground bg-background">
+      <body
+        suppressHydrationWarning
+        className="min-h-full flex flex-col font-sans antialiased text-foreground bg-background"
+      >
         {children}
       </body>
     </html>

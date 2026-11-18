@@ -31,13 +31,13 @@ export default function Hero({ handleScrollTo }: HeroProps) {
           {/* Copy section */}
           <div className="flex flex-col items-start">
             <span className="inline-flex items-center gap-[7px] px-[11px] py-[8px] border border-current rounded-full font-mono text-[10px] font-medium tracking-[0.6px] uppercase text-white">
-              <i className="w-[7px] h-[7px] rounded-full bg-current inline-block" /> WCC &amp; Undangan Digital Magetan
+              <i className="w-[7px] h-[7px] rounded-full bg-current inline-block" /> WCC, Photobooth &amp; Undangan Digital Magetan
             </span>
             <h1 className="max-w-[650px] my-[22px] font-serif font-extrabold text-[clamp(48px,6vw,84px)] leading-[0.91] tracking-[-3px] max-md:tracking-[-2.8px]">
               Ceritamu hadir dalam <em className="italic font-normal text-[#ffc6a4]">momen dan undangan.</em>
             </h1>
-            <p className="max-w-[430px] text-[#c3c1ce] text-[13px] leading-[1.75]">
-              titip.moment menyediakan Wedding Content Creator dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.
+            <p className="max-w-[450px] text-[#c3c1ce] text-[13px] leading-[1.75]">
+              titip.moment menyediakan Wedding Content Creator, Photobooth Digital QR, dan Undangan Digital untuk pernikahan di Magetan dan sekitarnya.
             </p>
             <div className="flex gap-[10px] flex-wrap mt-[28px]">
               <a
@@ -103,16 +103,16 @@ export default function Hero({ handleScrollTo }: HeroProps) {
       <div className="overflow-hidden py-[15px] bg-[#d92c3f] text-white font-mono text-[11px] font-semibold tracking-[0.4px]" aria-label="titip.moment wedding studio">
         <div className="animate-marquee-track">
           <span className="flex-none whitespace-nowrap pr-[24px]">
-            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
+            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; PHOTOBOOTH DIGITAL QR &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
           </span>
           <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
-            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
+            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; PHOTOBOOTH DIGITAL QR &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
           </span>
           <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
-            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
+            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; PHOTOBOOTH DIGITAL QR &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
           </span>
           <span aria-hidden="true" className="flex-none whitespace-nowrap pr-[24px]">
-            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
+            ✦ &nbsp; WEDDING CONTENT CREATOR MAGETAN &nbsp; ✦ &nbsp; PHOTOBOOTH DIGITAL QR &nbsp; ✦ &nbsp; UNDANGAN DIGITAL MAGETAN &nbsp; ✦ &nbsp; TITIP.MOMENT &nbsp;
           </span>
         </div>
       </div>
