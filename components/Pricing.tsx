@@ -227,7 +227,6 @@ export default function Pricing({
             <span className="text-[#b82e3c]">✦</span> Catatan &amp; Ketentuan Paket WCC
           </h3>
           <ul className="text-[10px] text-[#4e4c5b] space-y-[6px] font-medium">
-            <li>• Pengambilan gambar menggunakan perangkat <strong className="text-[#1d1c29]">iPhone 11 Pro</strong>.</li>
             <li>• Seluruh paket sudah termasuk <strong className="text-[#1d1c29]">gratis biaya transportasi untuk jarak kurang dari 10 km</strong>.</li>
             <li>• Untuk lokasi acara dengan jarak lebih dari 10 km, penyesuaian biaya transportasi dapat dikonsultasikan melalui WhatsApp.</li>
             <li>• Seluruh file <strong className="text-[#1d1c29]">raw video</strong> dan hasil editan dikirimkan melalui <strong className="text-[#1d1c29]">Google Drive</strong>.</li>
