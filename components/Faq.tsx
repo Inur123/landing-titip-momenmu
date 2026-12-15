@@ -14,11 +14,11 @@ export default function Faq() {
     },
     {
       q: "Berapa lama proses hasil video WCC selesai?",
-      a: "Seluruh hasil video vertikal dan Reels yang sudah diedit akan selesai dalam 1–2 hari kerja. Semua berkas foto dan video asli dikirimkan melalui Google Drive."
+      a: "Proses editing video dilakukan dengan cepat — tersedia penyelesaian kurang dari 24 jam (hingga 1–2 hari kerja untuk jumlah editan lebih banyak). Seluruh file raw video dan hasil editan dikirimkan melalui Google Drive."
     },
     {
       q: "Apa saja paket Wedding Content Creator yang tersedia?",
-      a: "Tersedia tiga paket WCC. Paket 1 seharga 150K mencakup 1 video recap, 2 konten, 3 jam standby, dan Google Drive. Paket 2 seharga 250K mencakup 1 video prepare, 1 recap, 1 adat, 2 video trend, 1 decor, 4 jam standby, dan Google Drive. Paket 3 seharga 350K mencakup 2 video prepare, 1 recap, 1 beauty, 1 akad, 1 adat, 1 decor, 2 video trend, 7 jam standby, dan seluruh hasil melalui Google Drive."
+      a: "Tersedia tiga paket WCC: Silver Package (200K — 2 jam standby, 1 trend by request, editing kurang dari 24 jam, all raw video), Gold Package (300K — 4 jam standby, 1 trend by request, 5 edit video, all raw video), dan Platinum Package (450K — 7 jam standby, 2 trend by request, 5+ edit video, all raw video). Seluruh paket sudah termasuk gratis biaya transportasi untuk jarak kurang dari 10 km."
     },
     {
       q: "Apa itu layanan Photobooth Digital titip.moment?",
@@ -30,7 +30,7 @@ export default function Faq() {
     },
     {
       q: "Apakah layanan WCC tersedia di luar area Magetan?",
-      a: "Tersedia. Untuk acara di luar Magetan seperti Madiun, Ngawi, atau Ponorogo, penyesuaian biaya transportasi akan dibicarakan terlebih dahulu."
+      a: "Tersedia. Seluruh paket WCC sudah termasuk gratis biaya transportasi untuk lokasi acara dengan jarak kurang dari 10 km. Untuk jarak lebih dari 10 km atau di luar area Magetan, penyesuaian biaya transportasi dapat dikonsultasikan terlebih dahulu melalui WhatsApp."
     }
   ];
 

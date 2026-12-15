@@ -9,7 +9,7 @@ const plusJakartaSans = Plus_Jakarta_Sans({
 
 const title = "WCC, Photobooth & Undangan Digital Magetan | titip.moment";
 const description =
-  "Wedding Content Creator (WCC), Photobooth Digital QR, dan Undangan Digital di Magetan. Paket WCC mulai 150K, Photobooth Digital real-time, serta konsultasi undangan online langsung via WhatsApp.";
+  "Wedding Content Creator (WCC), Photobooth Digital QR, dan Undangan Digital di Magetan. Paket WCC mulai 200K, Photobooth Digital real-time, serta konsultasi undangan online langsung via WhatsApp.";
 
 export const metadata: Metadata = {
   metadataBase: new URL("https://titipmoment.id"),
